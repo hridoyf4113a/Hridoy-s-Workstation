@@ -1,0 +1,9 @@
+install_scripts
+themes
+EOS-greter.conf
+QtProject.conf
+example.picom.conf
+mimeapps.list
+starship.toml
+user-dirs.dirs
+user-dirs.locale

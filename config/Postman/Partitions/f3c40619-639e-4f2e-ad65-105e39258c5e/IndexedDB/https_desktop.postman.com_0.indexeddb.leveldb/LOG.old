@@ -1,0 +1,20 @@
+2025/08/28-01:02:19.594 11574 Creating DB /home/hridoy004/.config/Postman/Partitions/f3c40619-639e-4f2e-ad65-105e39258c5e/IndexedDB/https_desktop.postman.com_0.indexeddb.leveldb since it was missing.
+2025/08/28-01:02:19.597 11574 Reusing MANIFEST /home/hridoy004/.config/Postman/Partitions/f3c40619-639e-4f2e-ad65-105e39258c5e/IndexedDB/https_desktop.postman.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/28-01:02:19.605 1158f Level-0 table #5: started
+2025/08/28-01:02:19.606 1158f Level-0 table #5: 526 bytes OK
+2025/08/28-01:02:19.607 1158f Delete type=0 #3
+2025/08/28-01:02:19.608 11574 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/28-01:02:19.610 11574 Level-0 table #7: started
+2025/08/28-01:02:19.611 11574 Level-0 table #7: 511 bytes OK
+2025/08/28-01:02:19.612 11574 Delete type=0 #4
+2025/08/28-01:02:19.613 11574 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/28-01:02:24.679 11575 Level-0 table #9: started
+2025/08/28-01:02:24.681 11575 Level-0 table #9: 48433 bytes OK
+2025/08/28-01:02:24.683 11575 Delete type=0 #6
+2025/08/28-01:02:24.683 11575 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 3450 : 1
+2025/08/28-01:02:24.683 11575 Compacting 1@0 + 1@1 files
+2025/08/28-01:02:24.686 11575 Generated table #10@0: 1816 keys, 21778 bytes
+2025/08/28-01:02:24.687 11575 Compacted 1@0 + 1@1 files => 21778 bytes
+2025/08/28-01:02:24.688 11575 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/28-01:02:24.688 11575 Delete type=2 #9
+2025/08/28-01:02:24.688 11574 Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 3450 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
