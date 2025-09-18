@@ -1,0 +1,13 @@
+[
+    // Shift+M → Explorer/File Tree
+    {
+        "key": "shift+m",
+        "command": "workbench.view.explorer"
+    },
+    // Shift+Space → last buffer/editor
+    {
+        "key": "shift+",
+        "command": "workbench.action.openPreviousRecentlyUsedEditor",
+        "when": "editorTextFocus"
+    }
+]

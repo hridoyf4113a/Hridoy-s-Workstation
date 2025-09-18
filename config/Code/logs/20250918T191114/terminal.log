@@ -1,0 +1,4 @@
+2025-09-18 19:28:36.463 [info] Latency measurements for local backend
+window<->ptyhost (message port): 1.90ms
+window<->ptyhostservice<->ptyhost: 6.40ms
+ptyhostservice<->ptyhost: 3.43ms []

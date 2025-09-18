@@ -1,0 +1,5 @@
+2025-09-18 20:38:33.225 [info] GitLens v17.4.1 activating in Visual Studio Code (1.104.0) on the desktop; language='en', logLevel='warn', defaultDateLocale='null' (475562232f2775465c4df5030b05774022233cabddb61ecb64dac0babaac4948|293c30e6-3489-49a0-948a-cd0e576e2aca1758206295948)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+
+2025-09-18 20:38:33.225 [info] [2025-09-18 14:38:33.193] [GIT    *572ms] [/home/hridoy004/notepad] git rev-parse --git-dir --git-common-dir [*572ms] (slow)
+

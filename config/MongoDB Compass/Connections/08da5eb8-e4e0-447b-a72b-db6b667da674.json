@@ -2,16 +2,16 @@
   "_id": "08da5eb8-e4e0-447b-a72b-db6b667da674",
   "connectionInfo": {
     "id": "08da5eb8-e4e0-447b-a72b-db6b667da674",
-    "connectionOptions": {
-      "connectionString": "mongodb://localhost:27017/",
-      "oidc": {}
-    },
-    "savedConnectionType": "recent",
+    "lastUsed": "2025-09-17T16:46:55.445Z",
     "favorite": {
       "name": "base-store",
       "color": "color4"
     },
-    "lastUsed": "2025-08-27T20:28:38.277Z"
+    "savedConnectionType": "recent",
+    "connectionOptions": {
+      "connectionString": "mongodb://localhost:27017/",
+      "oidc": {}
+    }
   },
   "version": 1
 }

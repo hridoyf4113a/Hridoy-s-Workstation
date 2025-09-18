@@ -1,0 +1,13 @@
+2025-09-18 19:11:15.088 [info] update#setState idle
+2025-09-18 19:11:45.091 [info] update#setState checking for updates
+2025-09-18 19:11:46.161 [info] update#setState available for download
+2025-09-18 19:15:42.759 [warning] [perf] profiling STARTED 71b8a516-2dd5-42d2-8550-c07dc1b05c0e
+2025-09-18 19:15:47.831 [warning] [perf] profiling DONE 71b8a516-2dd5-42d2-8550-c07dc1b05c0e
+2025-09-18 19:15:48.504 [warning] [perf] profiling STARTED 71b8a516-2dd5-42d2-8550-c07dc1b05c0e
+2025-09-18 19:15:53.630 [warning] [perf] profiling DONE 71b8a516-2dd5-42d2-8550-c07dc1b05c0e
+2025-09-18 19:15:55.114 [warning] [perf] profiling STARTED 71b8a516-2dd5-42d2-8550-c07dc1b05c0e
+2025-09-18 19:16:00.425 [warning] [perf] profiling DONE 71b8a516-2dd5-42d2-8550-c07dc1b05c0e
+2025-09-18 19:29:38.270 [info] Extension host with pid 29742 exited with code: 0, signal: unknown.
+2025-09-18 19:29:38.554 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 29703]: crashed with code 15 and reason 'killed'
+2025-09-18 19:31:48.921 [info] Extension host with pid 37057 exited with code: 0, signal: unknown.
+2025-09-18 19:31:49.242 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 37046]: crashed with code 15 and reason 'killed'

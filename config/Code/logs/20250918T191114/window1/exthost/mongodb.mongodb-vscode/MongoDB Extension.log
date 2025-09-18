@@ -1,0 +1,182 @@
+2025-09-18 19:15:56.963 [info] [extension] Activating extension... [
+  {
+    id: 'mongodb.mongodb-vscode',
+    version: '1.14.0',
+    mode: 'Production',
+    kind: 'UI',
+    extensionPath: '/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0',
+    logPath: '/home/hridoy004/.config/Code/logs/20250918T191114/window1/exthost/mongodb.mongodb-vscode',
+    workspaceStoragePath: undefined,
+    globalStoragePath: '/home/hridoy004/.config/Code/User/globalStorage/mongodb.mongodb-vscode',
+    defaultConnectionSavingLocation: 'Global',
+    buildInfo: {
+      nodeVersion: 'v22.18.0',
+      runtimePlatform: 'linux',
+      runtimeArch: 'x64'
+    }
+  }
+]
+2025-09-18 19:15:56.963 [info] [language server controller] Creating MongoDB Language Server... [
+  {
+    extensionPath: '/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0',
+    languageServer: {
+      id: 'mongodbLanguageServer',
+      name: 'MongoDB Language Server',
+      path: '/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0/dist/languageServer.js',
+      documentSelector: '[{"pattern":"**/*.mongodb.js"},{"pattern":"**/*.mongodb"}]'
+    }
+  }
+]
+2025-09-18 19:15:56.963 [info] [participant] Chat participant created [ { participantId: 'mongodb.participant' } ]
+2025-09-18 19:15:56.963 [info] [language server controller] Starting the language server... 
+2025-09-18 19:15:56.963 [info] [mcp-controller] Starting MCP server with config [
+  {
+    apiBaseUrl: 'https://cloud.mongodb.com/',
+    logPath: '/home/hridoy004/.mongodb/mongodb-mcp/.app-logs',
+    exportsPath: '/home/hridoy004/.mongodb/mongodb-mcp/exports',
+    exportTimeoutMs: 300000,
+    exportCleanupIntervalMs: 120000,
+    disabledTools: [ 'connect' ],
+    telemetry: 'enabled',
+    readOnly: false,
+    indexCheck: false,
+    confirmationRequiredTools: [
+      'atlas-create-access-list',
+      'atlas-create-db-user',
+      'drop-database',
+      'drop-collection',
+      'delete-many'
+    ],
+    transport: 'http',
+    httpPort: 0,
+    httpHost: '127.0.0.1',
+    loggers: [ 'mcp' ],
+    idleTimeoutMs: 600000,
+    notificationTimeoutMs: 540000,
+    httpHeaders: '<redacted>',
+    atlasTemporaryDatabaseUserLifetimeMs: 14400000,
+    apiClientId: '<redacted>',
+    apiClientSecret: '<redacted>'
+  }
+]
+2025-09-18 19:15:56.963 [info] [mcp-server] 1006001 - streamableHttpTransport: Server started on http://127.0.0.1:41605 
+2025-09-18 19:15:56.963 [info] [webview controller] Opening webview... 
+2025-09-18 19:15:56.963 [info] [telemetry] Segment analytics activated [
+  {
+    anonymousId: '2e7cef9e-0a71-4cfa-bf7e-296853c354ab',
+    traits: {
+      device_id: 'd5eab49dbc8d4145a21087ba370116fa8b0a7864ff032bb4cbf410379cd77ead'
+    }
+  }
+]
+2025-09-18 19:15:56.963 [info] [language server controller] MongoDBService initialized. Sending default settings... {"extensionPath":"/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0","connectionId":null,"hasConnectionString":false,"hasConnectionOptions":false} 
+2025-09-18 19:15:59.178 [info] [mcp-server] 1000002 - server: Server with version 1.0.0 started with transport StreamableHTTPServerTransport and agent runner {"name":"Visual Studio Code","version":"1.104.0","title":"unknown"} [ { sessionId: 'e94f2f54-0f41-4ab1-bad2-6b96d785ec32' } ]
+2025-09-18 19:16:09.073 [error] [telemetry] Failed to track telemetry [
+  TypeError: fetch failed
+      at node:internal/deps/undici/undici:13510:13
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at EQ.globalThis.fetch (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:201:24242)
+      at Publisher.send (/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0/dist/extension.js:35:802829) {
+    [cause]: AggregateError: 
+        at internalConnectMultiple (node:net:1134:18)
+        at internalConnectMultiple (node:net:1210:5)
+        at Timeout.internalConnectMultipleTimeout (node:net:1742:5)
+        at listOnTimeout (node:internal/timers:590:11)
+        at processTimers (node:internal/timers:523:7) {
+      code: 'ETIMEDOUT',
+      [errors]: [Array]
+    }
+  }
+]
+2025-09-18 19:24:59.215 [info] [mcp-server] 1006003 - sessionStore: Session is about to be closed due to inactivity [ { sessionId: 'e94f2f54-0f41-4ab1-bad2-6b96d785ec32' } ]
+2025-09-18 19:25:59.220 [info] [mcp-server] 1006003 - sessionStore: Session closed due to inactivity [ { sessionId: 'e94f2f54-0f41-4ab1-bad2-6b96d785ec32' } ]
+2025-09-18 19:29:38.165 [info] [extension] Deactivating extension... 
+2025-09-18 19:29:38.165 [info] [connection controller] Disconnect called, currently connected to [ null ]
+2025-09-18 19:29:38.165 [info] [language server controller] Changing MongoDBService active connection... [ { connectionId: null } ]
+2025-09-18 19:29:38.165 [error] [connection controller] Unable to disconnect: no active connection 
+2025-09-18 19:29:38.165 [info] [connection controller] Disconnect called, currently connected to [ null ]
+2025-09-18 19:29:38.165 [info] [language server controller] Changing MongoDBService active connection... [ { connectionId: null } ]
+2025-09-18 19:29:38.165 [error] [connection controller] Unable to disconnect: no active connection 
+2025-09-18 19:29:38.166 [info] [language server controller] Deactivating the language server... 
+2025-09-18 19:29:38.166 [info] [language server controller] Deactivating the language server... 
+2025-09-18 19:29:57.188 [info] [extension] Activating extension... [
+  {
+    id: 'mongodb.mongodb-vscode',
+    version: '1.14.0',
+    mode: 'Production',
+    kind: 'UI',
+    extensionPath: '/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0',
+    logPath: '/home/hridoy004/.config/Code/logs/20250918T191114/window1/exthost/mongodb.mongodb-vscode',
+    workspaceStoragePath: '/home/hridoy004/.config/Code/User/workspaceStorage/ed5a9573960bcb60d141c803a953a5bf/mongodb.mongodb-vscode',
+    globalStoragePath: '/home/hridoy004/.config/Code/User/globalStorage/mongodb.mongodb-vscode',
+    defaultConnectionSavingLocation: 'Global',
+    buildInfo: {
+      nodeVersion: 'v22.18.0',
+      runtimePlatform: 'linux',
+      runtimeArch: 'x64'
+    }
+  }
+]
+2025-09-18 19:29:57.188 [info] [language server controller] Creating MongoDB Language Server... [
+  {
+    extensionPath: '/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0',
+    languageServer: {
+      id: 'mongodbLanguageServer',
+      name: 'MongoDB Language Server',
+      path: '/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0/dist/languageServer.js',
+      documentSelector: '[{"pattern":"**/*.mongodb.js"},{"pattern":"**/*.mongodb"}]'
+    }
+  }
+]
+2025-09-18 19:29:57.188 [info] [participant] Chat participant created [ { participantId: 'mongodb.participant' } ]
+2025-09-18 19:29:57.188 [info] [language server controller] Starting the language server... 
+2025-09-18 19:29:57.219 [info] [telemetry] Segment analytics activated [
+  {
+    anonymousId: '2e7cef9e-0a71-4cfa-bf7e-296853c354ab',
+    traits: {
+      device_id: 'd5eab49dbc8d4145a21087ba370116fa8b0a7864ff032bb4cbf410379cd77ead'
+    }
+  }
+]
+2025-09-18 19:29:58.341 [info] [mcp-controller] Starting MCP server with config [
+  {
+    apiBaseUrl: 'https://cloud.mongodb.com/',
+    logPath: '/home/hridoy004/.mongodb/mongodb-mcp/.app-logs',
+    exportsPath: '/home/hridoy004/.mongodb/mongodb-mcp/exports',
+    exportTimeoutMs: 300000,
+    exportCleanupIntervalMs: 120000,
+    disabledTools: [ 'connect' ],
+    telemetry: 'enabled',
+    readOnly: false,
+    indexCheck: false,
+    confirmationRequiredTools: [
+      'atlas-create-access-list',
+      'atlas-create-db-user',
+      'drop-database',
+      'drop-collection',
+      'delete-many'
+    ],
+    transport: 'http',
+    httpPort: 0,
+    httpHost: '127.0.0.1',
+    loggers: [ 'mcp' ],
+    idleTimeoutMs: 600000,
+    notificationTimeoutMs: 540000,
+    httpHeaders: '<redacted>',
+    atlasTemporaryDatabaseUserLifetimeMs: 14400000,
+    apiClientId: '<redacted>',
+    apiClientSecret: '<redacted>'
+  }
+]
+2025-09-18 19:29:58.356 [info] [mcp-server] 1006001 - streamableHttpTransport: Server started on http://127.0.0.1:33199 
+2025-09-18 19:29:58.388 [info] [language server controller] MongoDBService initialized. Sending default settings... {"extensionPath":"/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0","connectionId":null,"hasConnectionString":false,"hasConnectionOptions":false} 
+2025-09-18 19:29:59.159 [info] [mcp-server] 1000002 - server: Server with version 1.0.0 started with transport StreamableHTTPServerTransport and agent runner {"name":"Visual Studio Code","version":"1.104.0","title":"unknown"} [ { sessionId: '12e9358c-85e2-465d-8205-5a5b42c403b0' } ]
+2025-09-18 19:31:48.844 [info] [extension] Deactivating extension... 
+2025-09-18 19:31:48.844 [info] [connection controller] Disconnect called, currently connected to [ null ]
+2025-09-18 19:31:48.844 [info] [language server controller] Changing MongoDBService active connection... [ { connectionId: null } ]
+2025-09-18 19:31:48.844 [error] [connection controller] Unable to disconnect: no active connection 
+2025-09-18 19:31:48.844 [info] [connection controller] Disconnect called, currently connected to [ null ]
+2025-09-18 19:31:48.845 [info] [language server controller] Changing MongoDBService active connection... [ { connectionId: null } ]
+2025-09-18 19:31:48.845 [error] [connection controller] Unable to disconnect: no active connection 
+2025-09-18 19:31:48.847 [info] [language server controller] Deactivating the language server... 
+2025-09-18 19:31:48.847 [info] [language server controller] Deactivating the language server... 

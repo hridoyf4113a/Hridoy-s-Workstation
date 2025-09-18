@@ -1,0 +1,17 @@
+Error: Could not warm up worker. Formatting a file for the first time may take longer than usual.
+Message: Cannot find module 'prettier-eslint'
+Require stack:
+- /home/hridoy004/.vscode/extensions/rvest.vs-code-prettier-eslint-6.0.0/dist/extension.js
+- /opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js
+Stacktrace: Error: Cannot find module 'prettier-eslint'
+Require stack:
+- /home/hridoy004/.vscode/extensions/rvest.vs-code-prettier-eslint-6.0.0/dist/extension.js
+- /opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1372:15)
+    at Module.n._resolveFilename (node:electron/js2c/utility_init:2:16249)
+    at Module.t._resolveFilename (file:///opt/visual-studio-code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:209:22931)
+    at require.resolve (node:internal/modules/helpers:145:19)
+    at Ve (/home/hridoy004/.vscode/extensions/rvest.vs-code-prettier-eslint-6.0.0/dist/extension.js:1:12704)
+    at Zt (/home/hridoy004/.vscode/extensions/rvest.vs-code-prettier-eslint-6.0.0/dist/extension.js:2:487)
+    at /home/hridoy004/.vscode/extensions/rvest.vs-code-prettier-eslint-6.0.0/dist/extension.js:2:718
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)

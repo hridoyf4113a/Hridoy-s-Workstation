@@ -1,0 +1,34 @@
+2025-09-18 19:12:13.541 [info] [getSessions] [all] starting
+2025-09-18 19:12:13.541 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:12:13.541 [info] [getSessions] [all] starting
+2025-09-18 19:12:13.541 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:12:13.542 [info] [getSessions] [all] starting
+2025-09-18 19:12:13.542 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:12:13.542 [info] [getSessions] [all] starting
+2025-09-18 19:12:13.542 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:12:13.545 [info] [getSessions] [email offline_access openid profile] starting
+2025-09-18 19:12:13.545 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows
+2025-09-18 19:12:23.456 [info] [getSessions] [email offline_access openid profile] returned 0 session(s)
+2025-09-18 19:15:36.958 [info] [getSessions] [all] starting
+2025-09-18 19:15:36.958 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:15:38.348 [info] [getSessions] [all] starting
+2025-09-18 19:15:38.348 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:15:53.955 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-09-18 19:15:53.955 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-09-18 19:15:55.508 [info] [getSessions] [all] starting
+2025-09-18 19:15:55.508 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:16:00.547 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-09-18 19:16:00.547 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-09-18 19:16:03.275 [info] [getSessions] [all] starting
+2025-09-18 19:16:03.275 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:29:58.545 [info] [getSessions] [all] starting
+2025-09-18 19:29:58.545 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:29:58.545 [info] [getSessions] [all] starting
+2025-09-18 19:29:58.545 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:29:58.545 [info] [getSessions] [all] starting
+2025-09-18 19:29:58.545 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:29:58.545 [info] [getSessions] [all] starting
+2025-09-18 19:29:58.545 [info] [getSessions] [all] returned 0 session(s)
+2025-09-18 19:29:58.547 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-09-18 19:29:58.547 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker is only available on Windows
+2025-09-18 19:30:02.276 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)

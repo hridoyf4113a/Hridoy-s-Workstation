@@ -2,7 +2,7 @@
 dynamic_padding = true
 padding.x = 5
 padding.y = 5
-opacity = 0.97
+opacity = 0.95
 decorations = "none"
 
 [env]
@@ -12,39 +12,37 @@ TERM = "xterm-256color"
 history = 10000
 multiplier = 3
 
-[cursor]
-style = "underline"
 
 [colors]
 draw_bold_text_with_bright_colors = true
 
 [colors.primary]
 background = "#222222"
-foreground = "#fff4d2"
+foreground = "#ffffff"
 
 [colors.cursor]
 text = "#000000"
-cursor ="#00ff90"
+cursor ="#8ec07c"
 
 [colors.normal]
 black = "#1d2021"
 red = "#cc241d"
-green = "#00ff00"
+green = "#3FB879"
 yellow = "#d79921"
-blue = "#458588"
+blue = "#5DB0DB"
 magenta = "#b16286"
-cyan = "#689d6a"
-white = "#a89984"
+cyan = "#00ffff"
+white = "#fff4d2"
 
 [colors.bright]
-black = "#a89984"
+black = "#555555"
 red = "#fb4934"
 green = "#b8bb26"
 yellow = "#fabd2f"
 blue = "#83a598"
 magenta = "#d3869b"
 cyan = "#8ec07c"
-white = "#fff4d2"
+white = "#ffffff"
 
 [font]
 size = 14

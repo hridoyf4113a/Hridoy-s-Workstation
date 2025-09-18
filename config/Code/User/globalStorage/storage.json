@@ -1,0 +1,74 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "475562232f2775465c4df5030b05774022233cabddb61ecb64dac0babaac4948",
+    "telemetry.devDeviceId": "ccbf5740-f4f2-4762-a4a5-86fc18026db9",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/hridoy004/notepad"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 42,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/hridoy004/notepad": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/hridoy004/notepad",
+            "backupPath": "/home/hridoy004/.config/Code/Backups/ed6bf4f814d77f64078335a7097d29ff",
+            "uiState": {
+                "mode": 1,
+                "x": 6,
+                "y": 37,
+                "width": 1908,
+                "height": 1037,
+                "zoomLevel": 1
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#282a36",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#f6f6f4",
+            "background": "#282a36",
+            "editorBackground": "#282a36",
+            "titleBarBackground": "#262626",
+            "activityBarBackground": "#343746",
+            "sideBarBackground": "#262626",
+            "statusBarBackground": "#191a21",
+            "statusBarNoFolderBackground": "#191a21"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 237,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 237,
+            "auxiliaryBarWidth": 237,
+            "workspaces": {
+                "ed5a9573960bcb60d141c803a953a5bf": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,18 @@
+2025-09-18 19:15:57.336 [info] Starting server MongoDB MCP Server
+2025-09-18 19:15:57.346 [info] Connection state: Starting
+2025-09-18 19:15:57.429 [info] Starting server from LocalProcess extension host
+2025-09-18 19:15:57.893 [info] Connection state: Running
+2025-09-18 19:15:59.227 [info] [server]: Server with version 1.0.0 started with transport StreamableHTTPServerTransport and agent runner {"name":"Visual Studio Code","version":"1.104.0","title":"unknown"}
+2025-09-18 19:15:59.513 [info] Discovered 20 tools
+2025-09-18 19:24:59.217 [info] [sessionStore]: Session is about to be closed due to inactivity
+2025-09-18 19:25:59.256 [info] [sessionStore]: Session closed due to inactivity
+2025-09-18 19:29:38.159 [warning] Extension host shut down, server will stop.
+2025-09-18 19:29:38.162 [info] Connection state: Stopped
+2025-09-18 19:29:58.958 [info] Starting server MongoDB MCP Server
+2025-09-18 19:29:58.958 [info] Connection state: Starting
+2025-09-18 19:29:58.960 [info] Starting server from LocalProcess extension host
+2025-09-18 19:29:58.961 [info] Connection state: Running
+2025-09-18 19:29:59.170 [info] [server]: Server with version 1.0.0 started with transport StreamableHTTPServerTransport and agent runner {"name":"Visual Studio Code","version":"1.104.0","title":"unknown"}
+2025-09-18 19:29:59.203 [info] Discovered 20 tools
+2025-09-18 19:31:48.768 [warning] Extension host shut down, server will stop.
+2025-09-18 19:31:48.773 [info] Connection state: Stopped

@@ -1,0 +1,44 @@
+{
+  "workbench.iconTheme": "material-icon-theme",
+  "files.autoSave": "afterDelay",
+  "editor.inlineSuggest.enabled": false,
+
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+    "editor.formatOnSave": true
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+    "editor.formatOnSave": true
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+    "editor.formatOnSave": true
+  },
+
+  "terminal.integrated.fontFamily": "Fira Code, JetBrains Mono, monospace",
+
+  "workbench.colorCustomizations": {
+    "terminal.background": "#000000",
+    "terminal.foreground": "#ffffff",
+    "terminalCursor.foreground": "#626968",
+    "terminal.ansiBlue": "#10cbe8",
+    "terminal.ansiGreen": "#00ff00",
+    "terminal.ansiRed": "#ff5555"
+  },
+  "explorer.confirmDelete": false,
+  "editor.formatOnSave": true,
+  "eslint.format.enable": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "workbench.colorTheme": "Dracula Theme Soft",
+  "mdb.mcp.server": "enabled"
+}
+{
+    // Vim insert mode keybinding
+    "vim.insertModeKeyBindings": [
+        {
+            "before": ["k", "j"],
+            "after": ["<Esc>"]
+        }
+    ]
+}

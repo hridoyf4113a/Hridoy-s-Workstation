@@ -1,0 +1,103 @@
+{
+   "checksum": "c7591048d135d81fa2afbe2d3fb13c65",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13389092362178293",
+            "date_last_used": "0",
+            "guid": "dc78a952-19ba-4fdd-96cb-901fe3de720b",
+            "id": "9",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "7 Best Websites for Movie Trailers",
+            "type": "url",
+            "url": "https://www.lifewire.com/movie-previews-3482259"
+         }, {
+            "date_added": "13398275770861639",
+            "date_last_used": "0",
+            "guid": "42dc8aa1-355b-4517-9f5f-6b0e7cf87cf0",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "ChatGPT",
+            "type": "url",
+            "url": "https://chatgpt.com/"
+         } ],
+         "date_added": "13401134860610658",
+         "date_last_used": "0",
+         "date_modified": "13398275770861639",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13378146329685255",
+            "date_last_used": "0",
+            "guid": "9b45806c-6bb6-4e96-b36a-75c7b8fe9195",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Sidcup Family Golf",
+            "type": "url",
+            "url": "https://sidcupfamilygolf.com/"
+         }, {
+            "date_added": "13378054971147086",
+            "date_last_used": "0",
+            "guid": "f28dac85-c808-4e60-8cab-9aa71459ae45",
+            "id": "6",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "API Directory - API Ninjas",
+            "type": "url",
+            "url": "https://api-ninjas.com/api"
+         }, {
+            "date_added": "13376769866094854",
+            "date_last_used": "0",
+            "guid": "9f5f284f-c1b1-4d58-a280-edaca8d841bc",
+            "id": "7",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Unsplash Image API | Free HD Photo API",
+            "type": "url",
+            "url": "https://unsplash.com/developers"
+         }, {
+            "date_added": "13380963359809123",
+            "date_last_used": "0",
+            "guid": "b7575199-2727-4439-ac46-bd2fd6bc6aa1",
+            "id": "8",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "create account",
+            "type": "url",
+            "url": "http://localhost:3000/"
+         } ],
+         "date_added": "13401134860610658",
+         "date_last_used": "0",
+         "date_modified": "13380963359809123",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13401134860610658",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CnAKUAiIgQISSiAAkgE2CjQKDmNocm9tZV9zeW5jX2JtEgU1MSFibRoSCbv39mnHPQYAEbv39mnHPQYAKXM/+GnHPQYA6gEMCOGQ2cUGEODAxf8CEgAqGGN2ajBJaHI0UHZrTzFiSUFVTGtQanc9PUgDEusBCAkS5gEKHFdxYjR6eEE2ZUkzOWhRdC9GTmdqeWVBSC9GYz0SZlo6QURxdEFaeUtFbHMyeTdmemdxQ3hmMk41ckxUSnlnaXlJSysvT0FHbGlKNFhweHNOaTdYdVI2VGpjRHdvVTRRRTYwKzJzZmVXS09xK3k4YUJmalowS3lmSHRsR0sraVB4YXc9PRgAIAAoADCn4/2ti9eMAzjC34ab4zJAwt+Gm+MyShx1d2dxUDJQUi91UnMwclUwbTk5RFptQzQ2V1k9Wh4iHGpFOUFaSWdjdzdKd2o1K0NvK3d5OWFrYkdmZz1lhw5yHhKrAQgBEqYBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9Ek5aOkFEcXRBWndSMkpIdTJrSm90dFVtYjBpZmtML2tZUUgrbXh4WndrQlo4YllmcU5uRmEwUHZXYVEzNTUvaFVNZzN4ZEJtcDlPYis5NmEYACAAKAAw4qG9r8m1jwM4AEAAShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAABLsAQgIEucBChxYZjBCT1ZKRWdoWVpoMXVQelVWaWVLSTdaSVU9EmZaOkFEcXRBWnlLRWxzMnk3ZnpncUN4ZjJONXJMVEpLOE5ORXF6ZU4rNktWM0pPcEtyM0wxZmNDaU9IU0tBY3VMQnJyRmZ4N2dYdHBYR0Jlb3VTRVlqcHZkSWM3NHlmRGgxTTVnPT0YACAAKAAw06C8iaDdjgM4wejr9sQyQMHo6/bEMkocOXlkKzVGOGFUNXM1ZXFqclV2MkdoNkRudlE0PVofIh3YeU1nT0VqYU5vV3VnUG0zODF0NDZsVFdJc3N3PWWIs0HNEusBCAYS5gEKHExIU3h5UUs1VytNUlpvblowQjBGa1N6NnJxND0SZlo6QURxdEFaeUtFbHMyeTdmemdxQ3hmMk41ckxUSjZPNVhzY3FrNE1yd1dXVjJDcjg2UXZ0bjBGU1RKa3pPdFpTdHZBVEJRQUkxcmtMd2N4dlIyYTlRcG1tMXdGZVpnWVBZZ3c9PRgAIAAoADDqoeLv7ZWKAziL7oGMujJAi+6BjLoyShx0NkdUNkRIcXhJbWJ5L204TkZUVzRGMEpmdk09Wh4iHEFNQTZhTzFodmlvUTZ4ZGduaWE1UHZGcGljWT1l84qXDRLsAQgHEucBChx1RW1PdkhGRGdiNzJzc2UwV1I0MEJRNWlhRGc9EmZaOkFEcXRBWnlLRWxzMnk3ZnpncUN4ZjJONXJMVEpMODFVMFh5NHluQzB0VUU2S3FSYlhmbnVvblRPcTZRcmN4S3p6TUlZVkNTWXZtRHBtT0Z5VnNSY2VlMDNiSEM0OE9UYjd3PT0YACAAKAAwk5eFvbrwiQM476Kdp7UyQO+inae1MkocTXVGbjN1akkwbFlOMzJSTnJVZ1VxZU04Q2lRPVofIh2xQXhBbVZrRlM2cFpJQURZZ0hHMklsKzFZUk1VPWW+Wg78EuwBCAUS5wEKHGM0Q3B6ODNlUDBQdWZlK1BVZzVBMjF0aEN4WT0SZlo6QURxdEFaeUtFbHMyeTdmemdxQ3hmMk41ckxUSm02My9xOW1ZVlBFWGtmK3NmL05GRCtXc1lPb1cwa205bjUvT1Q3RXlKTzJ6TDNJa25HbzdhcDFpTHBaTEtYRUVLcnVmVlE9PRgAIAAoADDA3YObwpiKAzjV+Mm3ujJA1fjJt7oyShxqZmpTYytoaGpnOGs0NHE1SEhFYXdrUnBUVmM9Wh8iHSBtOXVIRk1aUkMvR2JUa3cwWFRoMHRNdElkQUk9ZSoomt0SwwEIAhK+AQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRJmWjpBRHF0QVp3bkRVTkZxRzl6cGlOZE9hTnQyaTNlcGR0RU53bEFZRmhLYWxCQVNtV2tnaTN3VCtCcU95ZVB6c0FMWFltb1FZelNKTDNJRUc4TU9RNXo3aStVekpobThtWGgrdz09GAAgACgAMOKhva/JtY8DOABAAEocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAAAS7AEIChLnAQocQjJvZ1Y1YW5HeUZCT2JCbzVET2xwZytGN2p3PRJmWjpBRHF0QVp5S0VsczJ5N2Z6Z3FDeGYyTjVyTFRKNWNWNURlaUxDaHFhTXZ6KzdOMGJuME8xT2o5VWthZHYwVnREN2h4R0tLY0hCaXR0eFpTWCt6Q0tCQ3Fnd3NLMHdzZ2tJZz09GAAgASgBMMqHwbfnt48DOO7DhbaFM0Da5YCukDNKHEo0TGE3eklLTmR3SWlyd05tMG5WczQ1OGhpbz1aHyIdtVkvZlhHTXkyT3czdHBsY2JjWFRTWExzU1dnUT1l+JID1RLDAQgDEr4BChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EmZaOkFEcXRBWnlsZVB1TmVLWTlTKzNBRHlCY1laQ1ZaT2NxbTVXWVB2V1RaUFdnSSt1L0xodHJaZ2NOaUFSRGpHL21OTnVGNWNjSytDQ0JjT1MvTll5a0tDTzVGQ25iaVNha3Z3PT0YACAAKAAw4qG9r8m1jwM4AEAAShx5ek5CMDFjbjU0QTdjUlUwdVQrL1BnbVR0VW89WgBlAAAAADABOAA=",
+   "version": 1
+}

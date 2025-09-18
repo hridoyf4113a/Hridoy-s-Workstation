@@ -15,8 +15,15 @@ vim.keymap.set("n", "<leader>ee", ":Neotree toggle<CR>", { desc = "Toggle NeoTre
 vim.keymap.set("n", "<leader>ex", ":Neotree close<CR>", { desc = "Close NeoTree" })
 vim.keymap.set("n", "<leader>ef", ":Neotree focus<CR>", { desc = "Focus NeoTree" })
 vim.keymap.set("n", "<leader><leader>", ":Neotree focus<CR>", { desc = "Focus NeoTree" })
+vim.keymap.set("n", "M", ":Neotree focus<CR>", { desc = "Focus NeoTree" })
 vim.keymap.set("n", "<leader>er", ":Neotree refresh<CR>", { desc = "Refresh NeoTree" })
 
+vim.api.nvim_set_keymap(
+	"n", -- normal mode
+	"<leader>cs", -- key combination
+	":nohlsearch<CR>", -- command to clear search highlight
+	{ noremap = true, silent = true }
+)
 -- disable double click mouse
 vim.api.nvim_set_keymap("n", "<2-LeftMouse>", "", { noremap = true, silent = true })
 
@@ -85,8 +92,7 @@ map("n", "<leader>bl", ":blast<cr>", { desc = "Last Buffer", noremap = true, sil
 map("n", "<leader>bs", ":source %<cr>", { desc = "Source Buffer", noremap = true, silent = true })
 
 -- QuickFIx
-map("n", "<C-n>", ":cnext<cr>", { desc = "QuickFIx Next", noremap = true, silent = true })
-map("n", "<C-p>", ":cprev<cr>", { desc = "QuickFIx Prev", noremap = true, silent = true })
+map("n", "<C-Q>", ":cnext<cr>", { desc = "QuickFIx Next", noremap = true, silent = true })
 map("n", "<C-q>", ":cclose<cr>", { desc = "QuickFIx Close", noremap = true, silent = false })
 
 -- Splits and Panes

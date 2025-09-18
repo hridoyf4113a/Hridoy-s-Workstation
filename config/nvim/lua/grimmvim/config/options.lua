@@ -20,7 +20,7 @@ opt.whichwrap = "b,s,<,>,[,],h,l"
 opt.iskeyword:append("-,_")
 opt.virtualedit = "block"
 
-opt.wrap = false
+opt.wrap = true
 opt.number = true
 opt.relativenumber = true
 opt.cursorline = true
