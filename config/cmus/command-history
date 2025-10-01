@@ -1,2 +1,9 @@
+seek 60
+seek 50
+seek 10
+shuffle off
+shuffle on
+shuffle 
+suffle on
 set shuffle=true
 add ~/Music

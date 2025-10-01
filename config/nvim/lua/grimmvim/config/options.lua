@@ -20,7 +20,7 @@ opt.whichwrap = "b,s,<,>,[,],h,l"
 opt.iskeyword:append("-,_")
 opt.virtualedit = "block"
 
-opt.wrap = true
+opt.wrap = false
 opt.number = true
 opt.relativenumber = true
 opt.cursorline = true
@@ -28,9 +28,9 @@ opt.cursorcolumn = false
 opt.signcolumn = "yes"
 opt.wrapscan = false
 
-opt.tabstop = 2
-opt.softtabstop = 2
-opt.shiftwidth = 2
+opt.tabstop = 4
+opt.softtabstop = 4
+opt.shiftwidth = 4
 opt.smartindent = true
 opt.autoindent = true
 opt.expandtab = true

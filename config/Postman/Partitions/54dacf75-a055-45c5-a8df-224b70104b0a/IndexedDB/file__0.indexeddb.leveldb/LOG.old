@@ -1,7 +1,0 @@
-2025/08/28-01:01:29.136 11575 Creating DB /home/hridoy004/.config/Postman/Partitions/54dacf75-a055-45c5-a8df-224b70104b0a/IndexedDB/file__0.indexeddb.leveldb since it was missing.
-2025/08/28-01:01:29.139 11575 Reusing MANIFEST /home/hridoy004/.config/Postman/Partitions/54dacf75-a055-45c5-a8df-224b70104b0a/IndexedDB/file__0.indexeddb.leveldb/MANIFEST-000001
-2025/08/28-01:01:29.143 1158e Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
-2025/08/28-01:01:29.179 1158f Level-0 table #5: started
-2025/08/28-01:01:29.180 1158f Level-0 table #5: 691 bytes OK
-2025/08/28-01:01:29.182 1158f Delete type=0 #3
-2025/08/28-01:01:29.182 11574 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

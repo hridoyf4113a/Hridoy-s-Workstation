@@ -1,3 +1,0 @@
-2025-09-18 20:38:23.092 [info] MongoDBService initializing...
-2025-09-18 20:38:23.287 [info] MongoDBService initialized {"extensionPath":"/home/hridoy004/.vscode/extensions/mongodb.mongodb-vscode-1.14.0","connectionId":null,"hasConnectionString":false,"hasConnectionOptions":false}
-2025-09-18 20:38:43.830 [info] [Error - 8:38:43 PM] Server process exited with code 0.

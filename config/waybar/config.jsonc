@@ -1,36 +1,72 @@
 {
   "layer": "top",
   "height": 20,
-  "spacing": 4,
+  "spacing": 0,
   "margin-top" :4,
   "margin-right" :8,
   "margin-left" :8,
 
   "modules-left": [
     "custom/rofi",
-    "tray",
     "hyprland/workspaces",
   ],
 
   "modules-center": ["clock"],
 
   "modules-right": [
-    "network",
     "disk",
     "cpu",
     "custom/cpu_temp",
     "backlight",
     "pulseaudio",
+    "network",
+    "tray",
     "battery",
   ],
 
   "custom/rofi": {
-		"format": "<span ></span>",
+		"format": "<span >  </span>",
 		"on-click": "rofi -show drun -disable-history -show-icons",
     "on-click-right": "~/.config/custom_scripts/power.sh",
     "escape" : true,
     "tooltip" : false
 	},
+    "custom/kitty": {
+        "exec": "echo ' '",
+        "on-click": "kitty"
+    },
+    "custom/firefox": {
+        "exec": "echo ' '",
+        "on-click": "firefox-developer-edition"
+    },
+    "custom/thunderbird": {
+        "exec": "echo ' '",
+        "on-click": "thunderbird"
+    },
+    "custom/rhythmbox": {
+        "exec": "echo ' '",
+        "on-click": "rhythmbox"
+    },
+    "custom/postman": {
+        "exec": "echo '󱘖 '",
+        "on-click": "postman"
+    },
+    "custom/mongodb": {
+        "exec": "echo ' '",
+        "on-click": "mongodb-compass"
+    },
+    "custom/discord": {
+        "exec": "echo ' '",
+        "on-click": "discord"
+    },
+    "custom/dolphin": {
+        "exec": "echo '󱢴 '",
+        "on-click": "dolphin"
+    },
+    "custom/code": {
+        "exec": "echo ' '",
+        "on-click": "code"
+    },
 
 
   // Modules configuration
@@ -72,7 +108,7 @@
 		"default": ""
 	},
        "persistent-workspaces": {
-             "*": 4, // 5 workspaces by default on every monitor
+             "*": 3, // 5 workspaces by default on every monitor
              "HDMI-A-1": 3 // but only three on HDMI-A-1
        }
 },
