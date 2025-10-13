@@ -1,0 +1,12 @@
+import React from 'react'
+
+export default function UserInput() {
+  return (
+    <>
+    <h1 className='text-2xl font-bold text-gray-500'>Enter your fav movie here!</h1>
+    <input type="text" placeholder='enter title' className='border-2 p-2' />
+    <br />
+    <textarea type="text" placeholder='enter desc' className='border-2 p-2' />
+    </>
+  )
+}

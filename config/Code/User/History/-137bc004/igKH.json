@@ -1,0 +1,35 @@
+{
+  "editor.inlineSuggest.enabled": false,
+
+  "[javascriptreact]": {
+    "editor.formatOnSave": true
+  },
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["k", "j"],
+      "after": ["<Esc>"]
+    }
+  ],
+
+  "editor.fontLigatures": true,
+  "workbench.colorCustomizations": {
+    "terminal.background": "#181818",
+    "terminal.foreground": "#ffffff",
+    "terminalCursor.foreground": "#626968",
+    "terminal.ansiBlue": "#10cbe8",
+    "terminal.ansiGreen": "#00ff00",
+    "terminal.ansiRed": "#ff5555"
+  },
+  "explorer.confirmDelete": false,
+  "eslint.format.enable": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "mdb.mcp.server": "enabled",
+  "git.autofetch": true,
+  "files.autoSave": "afterDelay",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": true,
+  "editor.fontFamily": "'Consolas' , Droid Sans Mono', 'monospace', monospace"
+}

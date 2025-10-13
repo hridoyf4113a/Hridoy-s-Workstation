@@ -1,0 +1,16 @@
+2025-10-12 23:15:28.620 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2025-10-12 23:15:28.620 [info] [AutoSync] Enabled.
+2025-10-12 23:15:28.620 [info] [AutoSync] Suspended until auth token is available.
+2025-10-12 23:15:30.716 [info] [AutoSync] Triggered by Interval
+2025-10-12 23:15:30.716 [info] Sync started.
+2025-10-12 23:15:32.661 [info] Settings: Updated remote settings
+2025-10-12 23:15:32.678 [info] Settings: Updated last synchronized settings
+2025-10-12 23:15:32.909 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-10-12 23:15:32.917 [info] Snippets: No changes found during synchronizing snippets.
+2025-10-12 23:15:32.920 [info] Tasks: No changes found during synchronizing tasks.
+2025-10-12 23:15:32.929 [info] Mcp: No changes found during synchronizing mcp.
+2025-10-12 23:15:32.938 [info] GlobalState: No changes found during synchronizing ui state.
+2025-10-12 23:15:33.288 [info] Extensions: No changes found during synchronizing extensions.
+2025-10-12 23:15:33.390 [info] Prompts: No changes found during synchronizing prompts.
+2025-10-12 23:15:33.413 [info] Profiles: No changes found during synchronizing profiles.
+2025-10-12 23:15:33.417 [info] Sync done. Took 2715ms

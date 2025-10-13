@@ -1,0 +1,10 @@
+2025-10-12 22:54:19.857 [error] #2: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/bradlc/vscode-tailwindcss/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.860 [error] #3: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/christian-kohler/path-intellisense/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.862 [error] #4: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/dbaeumer/vscode-eslint/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.865 [error] #5: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/dsznajder/es7-react-js-snippets/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.869 [error] #6: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/esbenp/prettier-vscode/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.870 [error] #7: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/formulahendry/auto-rename-tag/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.870 [error] #8: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/rangav/vscode-thunder-client/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.873 [error] #9: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/usernamehw/errorlens/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.879 [error] #10: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscodevim/vim/latest - error GET Fetch timeout: 10000ms
+2025-10-12 22:54:19.879 [error] #11: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/xabikos/javascriptsnippets/latest - error GET Fetch timeout: 10000ms

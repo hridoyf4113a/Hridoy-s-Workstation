@@ -1,0 +1,53 @@
+2025-10-12 23:14:09.562 [info] [main] Log level: Info
+2025-10-12 23:14:09.562 [info] [main] Validating found git in: "git"
+2025-10-12 23:14:09.562 [info] [main] Using git "2.51.0" from "git"
+2025-10-12 23:14:09.562 [info] [Model][doInitialScan] Initial repository scan started
+2025-10-12 23:14:09.562 [info] > git rev-parse --show-toplevel [130ms]
+2025-10-12 23:14:09.562 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:09.562 [info] > git rev-parse --show-toplevel [31ms]
+2025-10-12 23:14:09.588 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2ms]
+2025-10-12 23:14:09.709 [info] [Model][openRepository] Opened repository (path): /home/hridoy004/notepad/client
+2025-10-12 23:14:09.709 [info] [Model][openRepository] Opened repository (real path): /home/hridoy004/notepad/client
+2025-10-12 23:14:09.709 [info] [Model][openRepository] Opened repository (kind): repository
+2025-10-12 23:14:09.766 [info] > git fetch [58ms]
+2025-10-12 23:14:09.787 [info] > git rev-parse --show-toplevel [21ms]
+2025-10-12 23:14:09.787 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:09.796 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-10-12 23:14:09.801 [info] > git config --get commit.template [42ms]
+2025-10-12 23:14:09.814 [info] > git config --get commit.template [24ms]
+2025-10-12 23:14:09.838 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:14:09.851 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:14:09.859 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [22ms]
+2025-10-12 23:14:09.951 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [61ms]
+2025-10-12 23:14:09.978 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [127ms]
+2025-10-12 23:14:09.997 [info] > git config --get --local branch.main.vscode-merge-base [19ms]
+2025-10-12 23:14:09.997 [warning] [Git][config] git config failed: Failed to execute git
+2025-10-12 23:14:10.017 [info] > git config --get commit.template [95ms]
+2025-10-12 23:14:10.055 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:14:10.055 [info] > git reflog main --grep-reflog=branch: Created from *. [38ms]
+2025-10-12 23:14:10.061 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-10-12 23:14:12.463 [info] > git status -z -uall [2386ms]
+2025-10-12 23:14:12.474 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2379ms]
+2025-10-12 23:14:13.277 [info] > git check-ignore -v -z --stdin [768ms]
+2025-10-12 23:14:13.278 [info] > git rev-parse --show-toplevel [318ms]
+2025-10-12 23:14:13.278 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:13.363 [info] > git rev-parse --show-toplevel [17ms]
+2025-10-12 23:14:13.363 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:13.410 [info] > git rev-parse --show-toplevel [18ms]
+2025-10-12 23:14:13.411 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:13.451 [info] > git rev-parse --show-toplevel [18ms]
+2025-10-12 23:14:13.451 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:13.477 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-12 23:14:13.477 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:29.973 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-12 23:14:29.973 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:30.830 [info] > git rev-parse --show-toplevel [5ms]
+2025-10-12 23:14:30.830 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:14:32.077 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-12 23:14:32.077 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:07.985 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-12 23:15:07.986 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:13.274 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-12 23:15:13.274 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:20.592 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-12 23:15:20.592 [info] fatal: not a git repository (or any of the parent directories): .git

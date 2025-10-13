@@ -1,0 +1,13 @@
+2025/10/10-16:00:55.440 b208 Reusing MANIFEST /home/hridoy004/.config/google-chrome/Default/IndexedDB/https_fmoviesunblocked.net_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/10-16:00:55.441 b208 Recovering log #25
+2025/10/10-16:00:55.441 b208 Reusing old log /home/hridoy004/.config/google-chrome/Default/IndexedDB/https_fmoviesunblocked.net_0.indexeddb.leveldb/000025.log 
+2025/10/10-16:00:55.451 b209 Level-0 table #29: started
+2025/10/10-16:00:55.453 b209 Level-0 table #29: 2066 bytes OK
+2025/10/10-16:00:55.455 b209 Delete type=0 #25
+2025/10/10-16:00:55.456 b208 Manual compaction at level-0 from '\x00\x09\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x09\x00\x00\x05' @ 383 : 1
+2025/10/10-16:00:55.456 b208 Compacting 1@0 + 1@1 files
+2025/10/10-16:00:55.457 b208 Generated table #30@0: 18 keys, 1347 bytes
+2025/10/10-16:00:55.457 b208 Compacted 1@0 + 1@1 files => 1347 bytes
+2025/10/10-16:00:55.458 b208 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/10-16:00:55.458 b208 Delete type=2 #29
+2025/10/10-16:00:55.458 b208 Manual compaction at level-0 from '\x00\x09\x00\x00\x05' @ 383 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at (end)

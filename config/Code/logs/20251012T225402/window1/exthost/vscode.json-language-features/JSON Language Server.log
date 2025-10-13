@@ -1,0 +1,37 @@
+2025-10-12 22:54:10.397 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:10.453 [info] cancelled
+2025-10-12 22:54:11.714 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:11.742 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:11.756 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:11.764 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:11.931 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:12.138 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2025-10-12 22:54:12.139 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2025-10-12 22:54:12.158 [info] read schema from vscode: vscode://schemas/launch
+2025-10-12 22:54:12.167 [info] read schema from vscode: vscode://schemas/token-styling
+2025-10-12 22:54:12.169 [info] read schema from vscode: vscode://schemas/textmate-colors
+2025-10-12 22:54:12.169 [info] read schema from vscode: vscode://schemas/workbench-colors
+2025-10-12 22:54:12.393 [info] cancelled
+2025-10-12 22:54:12.394 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:13.150 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:13.153 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:15.396 [info] schema change detected vscode://schemas/launch
+2025-10-12 22:54:15.397 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:15.481 [info] read schema from vscode: vscode://schemas/launch
+2025-10-12 22:54:16.449 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:16.457 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:18.213 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:18.223 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:21.118 [info] schema change detected vscode://schemas/settings/resourceLanguage
+2025-10-12 22:54:21.122 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:21.153 [info] schema change detected vscode://schemas/ignoredSettings
+2025-10-12 22:54:21.172 [info] schema change detected vscode://schemas/ignoredSettings
+2025-10-12 22:54:21.267 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:21.461 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2025-10-12 22:54:21.466 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2025-10-12 22:54:21.694 [info] cancelled
+2025-10-12 22:54:21.697 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:54:51.642 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:54:51.644 [info] read schema from vscode: vscode://schemas/settings/user
+2025-10-12 22:56:08.253 [info] schema change detected vscode://schemas/settings/user
+2025-10-12 22:56:08.271 [info] read schema from vscode: vscode://schemas/settings/user

@@ -1,0 +1,12 @@
+2025-10-12 22:56:33.579 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:33.579 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-10-12 22:56:33.870 [info] Started local extension host with pid 37932.
+2025-10-12 22:56:34.446 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:35.885 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:36.240 [info] Settings Sync: Account status changed from uninitialized to available
+2025-10-12 22:56:37.391 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:38.356 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:39.880 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:39.896 [error] An unknown error occurred. Please consult the log for more details.
+2025-10-12 22:56:41.007 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:56:41.762 [warning] Settings pattern "mcp" doesn't match any settings

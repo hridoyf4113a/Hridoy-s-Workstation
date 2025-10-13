@@ -1,0 +1,46 @@
+{
+  "editor.inlineSuggest.enabled": false,
+
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+    "editor.formatOnSave": true
+  },
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["k", "j"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "[javascript]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+    "editor.formatOnSave": true
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "rvest.vs-code-prettier-eslint",
+    "editor.formatOnSave": true
+  },
+
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font, monospace",
+  "editor.fontFamily": "Consolas,JetBrainsMono Nerd Font ,FiraCode Nerd Font, monospace",
+  "editor.fontLigatures": true,
+  "workbench.colorCustomizations": {
+    "terminal.background": "#000000",
+    "terminal.foreground": "#ffffff",
+    "terminalCursor.foreground": "#626968",
+    "terminal.ansiBlue": "#10cbe8",
+    "terminal.ansiGreen": "#00ff00",
+    "terminal.ansiRed": "#ff5555"
+  },
+  "explorer.confirmDelete": false,
+  "eslint.format.enable": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "mdb.mcp.server": "enabled",
+  "git.autofetch": true,
+  "files.autoSave": "afterDelay",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": true,
+  "workbench.iconTheme": null
+}

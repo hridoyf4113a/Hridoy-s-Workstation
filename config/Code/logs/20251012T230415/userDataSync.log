@@ -1,0 +1,5 @@
+2025-10-12 23:04:20.219 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2025-10-12 23:04:20.219 [info] [AutoSync] Enabled.
+2025-10-12 23:04:20.219 [info] [AutoSync] Suspended until auth token is available.
+2025-10-12 23:04:22.278 [info] [AutoSync] Triggered by Interval
+2025-10-12 23:04:22.278 [info] Sync started.

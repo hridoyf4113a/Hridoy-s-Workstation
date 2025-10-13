@@ -1,0 +1,8 @@
+2025-10-12 23:14:06.738 [info] Started local extension host with pid 88089.
+2025-10-12 23:14:12.725 [info] Settings Sync: Account status changed from uninitialized to available
+2025-10-12 23:14:13.689 [info] [perf] Render performance baseline is 161ms
+2025-10-12 23:14:14.121 [error] An unknown error occurred. Please consult the log for more details.
+2025-10-12 23:14:20.493 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:14:20.494 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-10-12 23:14:22.099 [warning] Settings pattern "GitHub.copilot.manageExtension" doesn't match any settings
+2025-10-12 23:15:22.163 [error] [File Watcher ('parcel')] Unexpected error stopping watcher: Unable to remove watcher: Invalid argument (path: /home/hridoy004/.cache/typescript/5.9/node_modules)

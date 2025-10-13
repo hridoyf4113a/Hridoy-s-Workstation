@@ -1,0 +1,26 @@
+export const getMovie = async (newMovie)=>{
+    const res = await fetch("http://localhost:4000/movie", {
+        method : "POST",
+        headers : {
+        "Content-Type": "application/json",
+        },
+        body : JSON.stringify(newMovie),
+        cache : "no-store",
+    })
+    const movie = await res.json();
+    return movie;
+}
+
+export const getMovies = async ()=>{
+    const res = await fetch("http://localhost:4000/movies", {
+        cache : "no-store",
+    })
+    const movies = res.json();
+    return movies;
+}
+
+export const deleteMovie = async ()=>{
+    const res = await fetch("http://localhost:4000/movie/delete", {
+        method : "DELETE",
+    })
+}

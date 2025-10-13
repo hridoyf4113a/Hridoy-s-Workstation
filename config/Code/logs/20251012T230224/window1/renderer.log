@@ -1,0 +1,34 @@
+2025-10-12 23:02:29.918 [info] Started local extension host with pid 79443.
+2025-10-12 23:02:31.957 [info] Settings Sync: Account status changed from uninitialized to available
+2025-10-12 23:02:35.420 [error] An unknown error occurred. Please consult the log for more details.
+2025-10-12 23:02:42.542 [error] Error while getting the latest version for the extension bradlc.vscode-tailwindcss from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.547 [error] Error while getting the latest version for the extension christian-kohler.path-intellisense from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.551 [error] Error while getting the latest version for the extension dbaeumer.vscode-eslint from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.561 [error] Error while getting the latest version for the extension dsznajder.es7-react-js-snippets from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.565 [error] Error while getting the latest version for the extension esbenp.prettier-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.581 [error] Error while getting the latest version for the extension formulahendry.auto-rename-tag from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.584 [error] Error while getting the latest version for the extension rangav.vscode-thunder-client from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.593 [error] Error while getting the latest version for the extension usernamehw.errorlens from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.598 [error] Error while getting the latest version for the extension vscodevim.vim from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:42.601 [error] Error while getting the latest version for the extension xabikos.javascriptsnippets from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:52.547 [error] Error while getting the latest version for the extension bradlc.vscode-tailwindcss. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.553 [error] Error while getting the latest version for the extension christian-kohler.path-intellisense. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.560 [error] Error while getting the latest version for the extension dbaeumer.vscode-eslint. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.567 [error] Error while getting the latest version for the extension dsznajder.es7-react-js-snippets. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.575 [error] Error while getting the latest version for the extension esbenp.prettier-vscode. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.583 [error] Error while getting the latest version for the extension formulahendry.auto-rename-tag. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.591 [error] Error while getting the latest version for the extension rangav.vscode-thunder-client. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.600 [error] Error while getting the latest version for the extension usernamehw.errorlens. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.611 [error] Error while getting the latest version for the extension vscodevim.vim. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.616 [error] Error while getting the latest version for the extension xabikos.javascriptsnippets. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:52.904 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:02:52.905 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-10-12 23:03:00.547 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:03:01.672 [info] [perf] Render performance baseline is 32ms
+2025-10-12 23:03:01.854 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-10-12 23:03:02.483 [error] Failed to fetch entitlements Failed to fetch
+2025-10-12 23:03:02.496 [error] Failed to fetch token entitlements Failed to fetch
+2025-10-12 23:03:02.912 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:03:10.551 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:03:12.915 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:03:20.557 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms

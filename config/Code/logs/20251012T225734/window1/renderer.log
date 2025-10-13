@@ -1,0 +1,33 @@
+2025-10-12 22:57:40.210 [info] Started local extension host with pid 39680.
+2025-10-12 22:57:41.312 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-10-12 22:57:44.268 [info] Settings Sync: Account status changed from uninitialized to available
+2025-10-12 22:57:46.087 [info] [perf] Render performance baseline is 191ms
+2025-10-12 22:57:49.201 [error] An unknown error occurred. Please consult the log for more details.
+2025-10-12 22:58:06.823 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:58:06.843 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-10-12 22:58:08.993 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:58:16.861 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:58:18.995 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:58:26.861 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:58:29.208 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:58:30.772 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:58:40.774 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:58:44.861 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:58:50.775 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:58:53.712 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:58:54.864 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:59:03.714 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:59:04.867 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:59:13.715 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:59:26.490 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:59:28.010 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:59:34.694 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 22:59:36.492 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:59:38.012 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:59:44.694 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 22:59:46.493 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:59:48.013 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 22:59:54.699 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:00:55.471 [warning] [backup tracker] suspended, ignoring unregister event file:///home/hridoy004/notepad/client/package.json 
+2025-10-12 23:00:55.472 [warning] [backup tracker] suspended, ignoring unregister event file:///home/hridoy004/notepad/server/package.json 
+2025-10-12 23:00:56.134 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.workingCopyHistory

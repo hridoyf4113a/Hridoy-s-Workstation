@@ -1,0 +1,28 @@
+2025-10-12 22:56:35.127 [info] Extension host with pid 37932 started
+2025-10-12 22:56:35.127 [info] Skipping acquiring lock for /home/hridoy004/.config/Code/User/workspaceStorage/1280ff1c70da5ce23ad1cb0ecfb16939.
+2025-10-12 22:56:35.475 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-10-12 22:56:35.545 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-10-12 22:56:35.758 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-10-12 22:56:35.941 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-10-12 22:56:35.945 [info] ExtensionService#_doActivateExtension christian-kohler.path-intellisense, startup: true, activationEvent: '*'
+2025-10-12 22:56:35.979 [info] ExtensionService#_doActivateExtension formulahendry.auto-rename-tag, startup: true, activationEvent: '*'
+2025-10-12 22:56:36.023 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2025-10-12 22:56:36.159 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-10-12 22:56:36.258 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-10-12 22:56:36.595 [info] Eager extensions activated
+2025-10-12 22:56:36.694 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:36.699 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:36.732 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:36.784 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:36.840 [info] ExtensionService#_doActivateExtension dsznajder.es7-react-js-snippets, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:37.713 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:37.943 [info] ExtensionService#_doActivateExtension usernamehw.errorlens, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:37.967 [info] ExtensionService#_doActivateExtension vscodevim.vim, startup: false, activationEvent: 'onStartupFinished'
+2025-10-12 22:56:38.409 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2025-10-12 22:56:38.852 [warning] DiagnosticCollection with name 'eslint' does already exist.
+2025-10-12 22:56:38.880 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-10-12 22:56:38.902 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-10-12 22:56:39.511 [error] Error: ENOENT: no such file or directory, open '/home/hridoy004/.config/Code/User/globalStorage/vscodevim.vim/.registers'
+2025-10-12 22:56:41.616 [info] Extension host terminating: renderer closed the MessagePort
+2025-10-12 22:56:41.689 [error] Error: ENOENT: no such file or directory, open '/home/hridoy004/.config/Code/User/globalStorage/vscodevim.vim/.registers'
+2025-10-12 22:56:41.695 [info] Extension host with pid 37932 exiting with code 0

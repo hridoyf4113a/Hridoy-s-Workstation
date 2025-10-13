@@ -1,0 +1,9 @@
+import React from 'react'
+
+export default function UserInput() {
+  return (
+    <>
+    <h1 className='text-2xl font-bold text-gray-500'>Enter your fav movie here!</h1>
+    </>
+  )
+}

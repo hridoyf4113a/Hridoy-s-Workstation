@@ -1,0 +1,134 @@
+[
+    // Explorer open
+    {
+        "key": "shift+m",
+        "command": "workbench.view.explorer",
+        "when": "vim.mode == 'Normal'"
+    },    // Explorer shortcuts (Normal mode only)
+    {
+        "key": "a",
+        "command": "explorer.newFile",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+a",
+        "command": "explorer.newFolder",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "d",
+        "command": "deleteFile",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "r",
+        "command": "renameFile",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "m",
+        "command": "filesExplorer.cut",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "y",
+        "command": "filesExplorer.copy",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "p",
+        "command": "filesExplorer.paste",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "x",
+        "command": "filesExplorer.cut",
+        "when": "explorerViewletVisible && filesExplorerFocus && !inputFocus && vim.mode == 'Normal'"
+    },{
+    "key": "u",
+    "command": "undo",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+},{
+    "key": "ctrl+a",
+    "command": "redo",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+},{
+    "key": "space w",
+    "command": "workbench.action.files.save",
+    "when": "editorTextFocus && vim.mode == 'Normal'"
+},
+
+
+
+
+    // Tab navigation (Normal mode only)
+    {
+        "key": "ctrl+right",
+        "command": "workbench.action.nextEditor",
+        "when": "vim.mode == 'Normal'"
+    },
+    {
+        "key": "ctrl+left",
+        "command": "workbench.action.previousEditor",
+        "when": "vim.mode == 'Normal'"
+    },
+    {
+        "key": "tab",
+        "command": "workbench.action.focusNextGroup",
+        "when": "vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+tab",
+        "command": "workbench.action.focusPreviousGroup",
+        "when": "vim.mode == 'Normal'"
+    },
+    // Close tab with x in Normal mode
+    {
+        "key": "x",
+        "command": "workbench.action.closeActiveEditor",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+       // Normal mode: Alt + hjkl for movement
+    {
+        "key": "alt+h",
+        "command": "cursorLeft",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "alt+l",
+        "command": "cursorRight",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "alt+j",
+        "command": "cursorDown",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "alt+k",
+        "command": "cursorUp",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+
+    // Insert mode: Alt + Arrow keys for movement
+    {
+        "key": "alt+left",
+        "command": "cursorLeft",
+        "when": "editorTextFocus && vim.mode == 'Insert'"
+    },
+    {
+        "key": "alt+right",
+        "command": "cursorRight",
+        "when": "editorTextFocus && vim.mode == 'Insert'"
+    },
+    {
+        "key": "alt+down",
+        "command": "cursorDown",
+        "when": "editorTextFocus && vim.mode == 'Insert'"
+    },
+    {
+        "key": "alt+up",
+        "command": "cursorUp",
+        "when": "editorTextFocus && vim.mode == 'Insert'"
+    }
+]

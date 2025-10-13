@@ -1,0 +1,16 @@
+{
+  "_id": "cd0b8593-92de-4168-9080-e8a54564b375",
+  "connectionInfo": {
+    "id": "cd0b8593-92de-4168-9080-e8a54564b375",
+    "lastUsed": "2025-10-10T03:58:46.507Z",
+    "favorite": {
+      "name": "Hridoy's Store"
+    },
+    "savedConnectionType": "recent",
+    "connectionOptions": {
+      "connectionString": "mongodb://localhost:27017/",
+      "oidc": {}
+    }
+  },
+  "version": 1
+}

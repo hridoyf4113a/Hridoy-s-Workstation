@@ -1,0 +1,47 @@
+2025-10-12 23:04:20.490 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:20.490 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-10-12 23:04:20.699 [info] Started local extension host with pid 80717.
+2025-10-12 23:04:22.111 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:22.280 [info] Settings Sync: Account status changed from uninitialized to available
+2025-10-12 23:04:23.162 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:24.921 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:25.933 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:25.933 [error] An unknown error occurred. Please consult the log for more details.
+2025-10-12 23:04:27.284 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:30.516 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:32.117 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:32.708 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:33.178 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.237 [error] Error while getting the latest version for the extension bradlc.vscode-tailwindcss from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.250 [error] Error while getting the latest version for the extension christian-kohler.path-intellisense from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.260 [error] Error while getting the latest version for the extension dbaeumer.vscode-eslint from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.264 [error] Error while getting the latest version for the extension dsznajder.es7-react-js-snippets from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.272 [error] Error while getting the latest version for the extension esbenp.prettier-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.280 [error] Error while getting the latest version for the extension formulahendry.auto-rename-tag from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.290 [error] Error while getting the latest version for the extension rangav.vscode-thunder-client from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.296 [error] Error while getting the latest version for the extension usernamehw.errorlens from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.305 [error] Error while getting the latest version for the extension vscodevim.vim from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.314 [error] Error while getting the latest version for the extension xabikos.javascriptsnippets from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:34.924 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:35.032 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:35.901 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:37.284 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:40.518 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:42.123 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:42.752 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:04:42.754 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:43.179 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.244 [error] Error while getting the latest version for the extension bradlc.vscode-tailwindcss. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.265 [error] Error while getting the latest version for the extension christian-kohler.path-intellisense. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.268 [error] Error while getting the latest version for the extension dbaeumer.vscode-eslint. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.270 [error] Error while getting the latest version for the extension dsznajder.es7-react-js-snippets. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.274 [error] Error while getting the latest version for the extension esbenp.prettier-vscode. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.279 [error] Error while getting the latest version for the extension formulahendry.auto-rename-tag. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.288 [error] Error while getting the latest version for the extension rangav.vscode-thunder-client. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.294 [error] Error while getting the latest version for the extension usernamehw.errorlens. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.300 [error] Error while getting the latest version for the extension vscodevim.vim. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.307 [error] Error while getting the latest version for the extension xabikos.javascriptsnippets. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:44.930 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:45.037 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:04:45.926 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:04:47.290 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms

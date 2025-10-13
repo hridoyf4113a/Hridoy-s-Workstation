@@ -1,0 +1,1 @@
+2025-10-12 23:15:22.267 [error] [File Watcher ('parcel')] Unexpected error stopping watcher: Unable to remove watcher: Invalid argument (path: /home/hridoy004/.cache/typescript/5.9/node_modules)

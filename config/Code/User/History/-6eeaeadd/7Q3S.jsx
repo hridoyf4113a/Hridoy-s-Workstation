@@ -1,0 +1,31 @@
+'use client'
+import { FileText } from "lucide-react";
+import React, { useState } from "react";
+import SingleNote from "./SingleNote";
+import UserInputs from "./UserInputs";
+
+export default async function Notes() {
+const [notes, setNotes] = useState();
+  return (
+    <>
+      <UserInputs notes={notes} />
+
+      <div className="w-full flex">
+        <div className="flex items-center gap-3 mt-15 rounded-md">
+          <FileText size={"1.5rem"} strokeWidth={"3"} className="" />
+          <h1 className="mt-1 tracking-wide text-2xl font-semibold">
+            My Notes
+          </h1>
+        </div>
+      </div>
+
+      <p className=" mt-3.5 font-mono text-sky-900/60 mb-1 text-sm">
+        Recently viewed
+      </p>
+
+      <div className="w-full flex rounded-lg  flex-wrap gap-4 relative h-107.5 overflow-y-scroll no-scrollbar">
+        <SingleNote  notes={notes} setNotes={setNotes} />
+      </div>
+    </>
+  );
+}

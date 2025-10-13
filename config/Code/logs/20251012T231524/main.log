@@ -1,0 +1,5 @@
+2025-10-12 23:15:24.314 [info] update#setState idle
+2025-10-12 23:15:54.312 [info] update#setState checking for updates
+2025-10-12 23:15:54.337 [info] update#setState available for download
+2025-10-12 23:16:40.926 [info] Extension host with pid 88857 exited with code: 0, signal: unknown.
+2025-10-12 23:16:41.000 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 88873]: crashed with code 15 and reason 'killed'

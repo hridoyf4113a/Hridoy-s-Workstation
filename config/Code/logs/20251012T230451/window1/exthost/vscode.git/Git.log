@@ -1,0 +1,63 @@
+2025-10-12 23:04:58.735 [info] [main] Log level: Info
+2025-10-12 23:04:58.735 [info] [main] Validating found git in: "git"
+2025-10-12 23:04:58.735 [info] [main] Using git "2.51.0" from "git"
+2025-10-12 23:04:58.735 [info] [Model][doInitialScan] Initial repository scan started
+2025-10-12 23:04:58.735 [info] > git rev-parse --show-toplevel [15ms]
+2025-10-12 23:04:58.735 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:04:58.735 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-12 23:04:58.735 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:04:58.735 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-12 23:04:58.735 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [59ms]
+2025-10-12 23:04:58.735 [info] [Model][openRepository] Opened repository (path): /home/hridoy004/notepad/client
+2025-10-12 23:04:58.735 [info] [Model][openRepository] Opened repository (real path): /home/hridoy004/notepad/client
+2025-10-12 23:04:58.735 [info] [Model][openRepository] Opened repository (kind): repository
+2025-10-12 23:04:58.735 [info] > git fetch [24ms]
+2025-10-12 23:04:58.745 [info] > git rev-parse --show-toplevel [21ms]
+2025-10-12 23:04:58.745 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:04:58.752 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-10-12 23:04:58.753 [info] > git config --get commit.template [34ms]
+2025-10-12 23:04:58.761 [info] > git config --get commit.template [17ms]
+2025-10-12 23:05:00.222 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:05:00.225 [info] > git rev-parse --show-toplevel [1465ms]
+2025-10-12 23:05:00.225 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:05:00.374 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:05:00.393 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [171ms]
+2025-10-12 23:05:00.651 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [246ms]
+2025-10-12 23:05:00.672 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [299ms]
+2025-10-12 23:05:01.122 [info] > git config --get --local branch.main.vscode-merge-base [450ms]
+2025-10-12 23:05:01.122 [warning] [Git][config] git config failed: Failed to execute git
+2025-10-12 23:05:01.144 [info] > git config --get commit.template [547ms]
+2025-10-12 23:05:01.296 [info] > git check-ignore -v -z --stdin [128ms]
+2025-10-12 23:05:01.303 [info] > git reflog main --grep-reflog=branch: Created from *. [159ms]
+2025-10-12 23:05:01.361 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:05:01.364 [info] > git rev-parse --show-toplevel [71ms]
+2025-10-12 23:05:01.364 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:05:01.397 [info] > git show --textconv :src/app/components/Notes.jsx [24ms]
+2025-10-12 23:05:01.413 [info] > git ls-files --stage -- src/app/components/Notes.jsx [31ms]
+2025-10-12 23:05:01.440 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [79ms]
+2025-10-12 23:05:01.487 [info] > git status -z -uall [28ms]
+2025-10-12 23:05:01.493 [info] > git hash-object -t tree /dev/null [53ms]
+2025-10-12 23:05:01.493 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/hridoy004/notepad/client/src/app/components/Notes.jsx.git?%7B%22path%22%3A%22%2Fhome%2Fhridoy004%2Fnotepad%2Fclient%2Fsrc%2Fapp%2Fcomponents%2FNotes.jsx%22%2C%22ref%22%3A%22%22%7D
+2025-10-12 23:05:01.493 [info] > git hash-object -t tree /dev/null [67ms]
+2025-10-12 23:05:01.493 [warning] [GitFileSystemProvider][stat] File not found - git:/home/hridoy004/notepad/client/src/app/components/Notes.jsx.git?%7B%22path%22%3A%22%2Fhome%2Fhridoy004%2Fnotepad%2Fclient%2Fsrc%2Fapp%2Fcomponents%2FNotes.jsx%22%2C%22ref%22%3A%22%22%7D
+2025-10-12 23:05:01.503 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [25ms]
+2025-10-12 23:05:01.680 [info] > git blame --root --incremental 8ba1cd60f8dd4318dae720df325c469bc05101da -- src/app/components/Notes.jsx [10ms]
+2025-10-12 23:05:01.680 [info] fatal: no such path src/app/components/Notes.jsx in 8ba1cd60f8dd4318dae720df325c469bc05101da
+2025-10-12 23:05:19.872 [info] > git rev-parse --show-toplevel [11ms]
+2025-10-12 23:05:19.872 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:05:22.483 [info] > git rev-parse --show-toplevel [23ms]
+2025-10-12 23:05:22.483 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:05:27.617 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-12 23:05:27.617 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:05:27.653 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-12 23:05:27.653 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:05:39.283 [info] > git config --get commit.template [15ms]
+2025-10-12 23:05:39.301 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:05:39.303 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-10-12 23:05:39.322 [info] > git status -z -uall [10ms]
+2025-10-12 23:05:39.324 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-10-12 23:05:45.671 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:05:45.674 [info] > git config --get commit.template [25ms]
+2025-10-12 23:05:45.679 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-10-12 23:05:45.720 [info] > git status -z -uall [22ms]
+2025-10-12 23:05:45.723 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]

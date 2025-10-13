@@ -1,0 +1,1382 @@
+2025-10-13T17:59:20 event: RTIOThread could not get realtime scheduling, continuing anyway: sched_setscheduler failed: Operation not permitted
+2025-10-13T17:59:20 update: spawned thread for update job id 1
+2025-10-13T17:59:20 update: starting
+2025-10-13T17:59:20 state_file: Loading state file /home/hridoy004/.config/mpd/state
+2025-10-13T17:59:20 exception: Failed to open "/home/hridoy004/.config/mpd/state": No such file or directory
+2025-10-13T17:59:20 update: reading /Blue(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Blue(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Vision(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Vision(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Wicked Game(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Wicked Game(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Marigold(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Marigold(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Aap Ki Kashish(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Aap Ki Kashish(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Goa Beach(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Goa Beach(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Real Slim Shady(MP3_320K) (1).mp3
+2025-10-13T17:59:20 update: added /The Real Slim Shady(MP3_320K) (1).mp3
+2025-10-13T17:59:20 update: reading /Eto Kosto(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Eto Kosto(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /My Feelings(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /My Feelings(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Close Your Eyes(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Close Your Eyes(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Perfect(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Perfect(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Purnota(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Purnota(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Pure Love(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Pure Love(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Luna(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Luna(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Until It_s Gone(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Until It_s Gone(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Ekhon Anek Raat Unplugged (Unplugged)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Ekhon Anek Raat Unplugged (Unplugged)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Stronger(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: ignoring unrecognized file /Stronger(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: reading /60_s Love(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /60_s Love(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /Do It All Again(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Do It All Again(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Lost Control(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Lost Control(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Playing God(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Playing God(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Highway to Hell(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Highway to Hell(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Innocente(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Innocente(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /This Love(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /This Love(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /ONE BOTTLE DOWN(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /ONE BOTTLE DOWN(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Smooth Criminal(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Smooth Criminal(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Born a Rockstar(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Born a Rockstar(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Stereo Hearts(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Stereo Hearts(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Pain(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Pain(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /2U(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /2U(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /One Day(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /One Day(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /We Don_t Talk Anymore(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /We Don_t Talk Anymore(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Alone(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Alone(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Ghum (Official)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Ghum (Official)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /we fell in love in october(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /we fell in love in october(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /I Wanna Be Yours(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I Wanna Be Yours(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /No Rival(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /No Rival(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Treat You Better(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Treat You Better(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Can You Feel My Heart(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Can You Feel My Heart(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Nijer Jonno(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Nijer Jonno(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Another Love(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: added /Another Love(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: reading /Invisible(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Invisible(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Ain_t My Fault(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Ain_t My Fault(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /I Hate Myself for Loving You(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I Hate Myself for Loving You(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Natural(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Natural(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Kiss the Sky (from The Wild Robot)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Kiss the Sky (from The Wild Robot)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /All Falls Down(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /All Falls Down(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bol Do Na Zara(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bol Do Na Zara(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Save Your Tears(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Save Your Tears(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Somadhi By James __ Oi Oparer Dak Ese Gese James __ ওই ওপারের ডাক এসে গেছে জেমস(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Somadhi By James __ Oi Oparer Dak Ese Gese James __ ওই ওপারের ডাক এসে গেছে জেমস(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Devil(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Devil(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /On My Own(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /On My Own(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Royalty(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Royalty(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Broken Angel - Feat. Helena(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Broken Angel - Feat. Helena(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Stereo Love (Extended Mix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Stereo Love (Extended Mix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Rain Over Me(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Rain Over Me(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Kill(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Kill(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Adverb - Kotodur _ কত দূর (Official Music Video)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Adverb - Kotodur _ কত দূর (Official Music Video)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Shatter Me Feat. Lzzy Hale(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Shatter Me Feat. Lzzy Hale(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /MALA SANTA(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /MALA SANTA(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Princesses Don_t Cry(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Princesses Don_t Cry(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Something In The Way(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Something In The Way(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Hotel California(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Hotel California(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Spectre 2.0(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Spectre 2.0(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Home(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Home(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Ark(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Ark(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Kya Mujhe Pyar Hai(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Kya Mujhe Pyar Hai(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Satisfya(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Satisfya(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Birds(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Birds(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bring Me To Life(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bring Me To Life(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Diamonds(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Diamonds(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Gangsta_s Paradise(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Gangsta_s Paradise(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Mi Gente(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Mi Gente(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Living Hell(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Living Hell(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /Brown Rang(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Brown Rang(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Show Must Go On(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Show Must Go On(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Rise Up(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Rise Up(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Whatever It Takes(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Whatever It Takes(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Shameless(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Shameless(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Tu Hi Hai Aashiqui (Solo)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Tu Hi Hai Aashiqui (Solo)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Pehli Nazar Mein(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Pehli Nazar Mein(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /Popular (From The Idol Vol. 1 (Music from the HBO Original Series))(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Popular (From The Idol Vol. 1 (Music from the HBO Original Series))(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Hislerim(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Hislerim(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Nights(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Nights(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Je Rajar Rani Nai(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Je Rajar Rani Nai(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Kheech Meri Photo(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Kheech Meri Photo(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bad Habits(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bad Habits(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Apna Time Aayega(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Apna Time Aayega(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Older(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Older(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Monster(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Monster(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Serena - Safari (Hakan Akkus Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Serena - Safari (Hakan Akkus Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Odyssey(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Odyssey(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /There_s Nothing Holdin_ Me Back(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: ignoring unrecognized file /There_s Nothing Holdin_ Me Back(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: reading /Why This Kolaveri Di_ (The Soup of Love)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Why This Kolaveri Di_ (The Soup of Love)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Die For You ft. Grabbitz __ Official Music Video __ VALORANT Champions 2021(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Die For You ft. Grabbitz __ Official Music Video __ VALORANT Champions 2021(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Aise Na Mujhe Tum Dekho(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Aise Na Mujhe Tum Dekho(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /B.Y.O.B(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /B.Y.O.B(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Broken(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Broken(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Tum Hi Ho(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Tum Hi Ho(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Soldier(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Soldier(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Smells Like Teen Spirit(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Smells Like Teen Spirit(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Darkside(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Darkside(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /MIDDLE OF THE NIGHT(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /MIDDLE OF THE NIGHT(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Piya Aaye Na(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Piya Aaye Na(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Angel(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Angel(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Animal(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Animal(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /KABIRA(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /KABIRA(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dil Bechara(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dil Bechara(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Linkin Park - In The End (Mellen Gi _ Tommee Profitt Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Linkin Park - In The End (Mellen Gi _ Tommee Profitt Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Kya Mujhe Pyar Hai(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: ignoring unrecognized file /Kya Mujhe Pyar Hai(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: reading /Sing 2 Audition Medley(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Sing 2 Audition Medley(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Six Days (Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Six Days (Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Drag Me Down(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Drag Me Down(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /It Must Have Been Love (From the Film _Pretty Woman_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /It Must Have Been Love (From the Film _Pretty Woman_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Creepin_(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Creepin_(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /NUMB(MP3_320K)_2.mp3
+2025-10-13T17:59:20 update: added /NUMB(MP3_320K)_2.mp3
+2025-10-13T17:59:20 update: reading /Wrecking Ball(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Wrecking Ball(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Nothing Makes Sense Anymore(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Nothing Makes Sense Anymore(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Never Ending Story(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Never Ending Story(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Tu Hi Meri Shab Hai (From _Gangster_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Tu Hi Meri Shab Hai (From _Gangster_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /To Hell and Back(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /To Hell and Back(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /SAD GIRLZ LUV MONEY (Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /SAD GIRLZ LUV MONEY (Remix)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Beat It(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Beat It(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Runaway(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: added /Runaway(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: reading /Cheri Cheri Lady(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Cheri Cheri Lady(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Failure(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Failure(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Down with the Sickness(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Down with the Sickness(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Rajahin Rajjo(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Rajahin Rajjo(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Jabra Fan(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Jabra Fan(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Summertime Sadness(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Summertime Sadness(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Shape of You(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Shape of You(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Mann Mera(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Mann Mera(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Ek Akash Tara(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Ek Akash Tara(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Afterlife (from the Netflix Series _Devil May Cry_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Afterlife (from the Netflix Series _Devil May Cry_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Old Town Road(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Old Town Road(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Eye of the Tiger(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Eye of the Tiger(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Uptown Funk(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Uptown Funk(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Enemy (From the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Enemy (From the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Papercut(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Papercut(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Angel Baby(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Angel Baby(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Stronger(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Stronger(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Harleys In Hawaii(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Harleys In Hawaii(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Odyssey(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Odyssey(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /THE LONELIEST(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /THE LONELIEST(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Obosthan(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Obosthan(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bleed It Out(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bleed It Out(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /BLUE(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: added /BLUE(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: reading /Baby(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Baby(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bhool Bhulaiyaa(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bhool Bhulaiyaa(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Smack That(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Smack That(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Talking to the Moon(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Talking to the Moon(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /They Don_t Care About Us(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /They Don_t Care About Us(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /Encore - Srotoshinni _ Official Audio(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Encore - Srotoshinni _ Official Audio(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Black Widow(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Black Widow(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Confusion(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Confusion(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Royals(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Royals(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Yolu Yok (feat. Zerrin)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Yolu Yok (feat. Zerrin)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dooset Daram(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dooset Daram(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dreams(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dreams(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /So Far Away(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /So Far Away(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Final Countdown(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Final Countdown(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /kobita-song by nobel(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /kobita-song by nobel(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Chale Aana (From _De De Pyaar De_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Chale Aana (From _De De Pyaar De_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Say My Name(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: added /Say My Name(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: reading /Faasle(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Faasle(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Khud Se Judah(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Khud Se Judah(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Until Eternity(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Until Eternity(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /My Heart Will Go On(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /My Heart Will Go On(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Banjaara(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Banjaara(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Do I Wanna Know_(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Do I Wanna Know_(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Sab Ho Jaane De(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Sab Ho Jaane De(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Phir Mohabbat(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Phir Mohabbat(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Alejandro(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Alejandro(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Monsters(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Monsters(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /My Life Is Going On (Música Original De La Serie De TV La Casa De Papel _ Money Heist)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /My Life Is Going On (Música Original De La Serie De TV La Casa De Papel _ Money Heist)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Extra Mile(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Extra Mile(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Tera Zikr(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Tera Zikr(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Tattoo(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Tattoo(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Who I Am(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Who I Am(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /17 Prishtha(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /17 Prishtha(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dream On(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dream On(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Jahaan Tum Ho(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Jahaan Tum Ho(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /INDUSTRY BABY(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /INDUSTRY BABY(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Love You Like a Love Song(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: ignoring unrecognized file /Love You Like a Love Song(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: reading /My Heroine(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /My Heroine(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /I_m Shipping Up To Boston(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I_m Shipping Up To Boston(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Fantastic (from the series Arcane League of Legends)(MP3_320K)_private.lrc
+2025-10-13T17:59:20 ffmpeg/lrc: Format lrc probed with size=2048 and score=50
+2025-10-13T17:59:20 ffmpeg/lrc: Before avformat_find_stream_info() pos: 1575 bytes read:1575 seeks:0 nb_streams:1
+2025-10-13T17:59:20 ffmpeg/lrc: All info found
+2025-10-13T17:59:20 ffmpeg/lrc: stream 0: start_time: NOPTS duration: NOPTS
+2025-10-13T17:59:20 ffmpeg/lrc: format: start_time: NOPTS duration: NOPTS (estimate from bit rate) bitrate=0 kb/s
+2025-10-13T17:59:20 ffmpeg/lrc: After avformat_find_stream_info() pos: 1575 bytes read:1575 seeks:0 frames:0
+2025-10-13T17:59:20 update: ignoring unrecognized file /Fantastic (from the series Arcane League of Legends)(MP3_320K)_private.lrc
+2025-10-13T17:59:20 update: reading /Body Was Made(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Body Was Made(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Pressure(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Pressure(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Angels in Tibet(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Angels in Tibet(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Rockstar(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Rockstar(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Malang (Title Track) [From _Malang - Unleash The Madness_](MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Malang (Title Track) [From _Malang - Unleash The Madness_](MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Something Just Like This(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Something Just Like This(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Carol of the Bells(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Carol of the Bells(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /I See Red(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I See Red(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Silence of Reality(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Silence of Reality(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Hashimukh(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Hashimukh(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Waiting for the End(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Waiting for the End(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /FRIENDS(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /FRIENDS(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Animals(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Animals(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Never Say Never(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Never Say Never(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Into Your Arms(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Into Your Arms(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Duaa(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Duaa(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dead Sara - Weatherman(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dead Sara - Weatherman(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Rab Ka Shukrana(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Rab Ka Shukrana(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Emptiness Machine(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Emptiness Machine(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /I Love Rock _N Roll(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I Love Rock _N Roll(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Cancer(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Cancer(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Sing Me to Sleep(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Sing Me to Sleep(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Sucker for Pain(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Sucker for Pain(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Hurts So Good(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Hurts So Good(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /One Last Breath(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /One Last Breath(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /I_m a Mess(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I_m a Mess(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Crawling(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Crawling(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Avash(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Avash(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Hell You Call A Dream(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Hell You Call A Dream(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /everything i wanted(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /everything i wanted(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Golden Brown(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Golden Brown(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Wrong Side of Heaven(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Wrong Side of Heaven(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Throne(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Throne(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /GUZARISH(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /GUZARISH(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Priyotoma(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Priyotoma(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /I Was Never There(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /I Was Never There(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Jao Pakhi Bolo Tare(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Jao Pakhi Bolo Tare(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bad Boy(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bad Boy(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Heart-Shaped Box(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Heart-Shaped Box(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Shadow Of Mine(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Shadow Of Mine(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /My Passion (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /My Passion (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Wake Up(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Wake Up(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /See You Again(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /See You Again(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /High School(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /High School(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Old Time Rock _ Roll(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Old Time Rock _ Roll(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Apocalypse(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Apocalypse(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Phire To Pabona(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Phire To Pabona(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Wake Me up When September Ends(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Wake Me up When September Ends(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Let Me Love You(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Let Me Love You(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Comfortably Numb(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Comfortably Numb(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Headlights(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Headlights(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Goodbye Yellow Brick Road(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Goodbye Yellow Brick Road(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /California Dreamin_(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /California Dreamin_(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Are You Lonely(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Are You Lonely(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Deewana(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Deewana(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Saiyaara(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Saiyaara(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /_baby one more time(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /_baby one more time(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Are You Ok_(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Are You Ok_(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dangerous(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dangerous(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Night We Met(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Night We Met(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Carnival of Rust(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Carnival of Rust(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Make You Mine(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Make You Mine(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Fearless(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Fearless(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Final Masquerade(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Final Masquerade(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /VILLAIN(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /VILLAIN(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /On My Way(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /On My Way(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dance With The Devil(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dance With The Devil(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /In My Head(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: added /In My Head(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: reading /Mere Naam Tu (From _Zero_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Mere Naam Tu (From _Zero_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /2002(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /2002(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Kings _ Queens(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Kings _ Queens(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Sucker (from the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Sucker (from the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Hymn for the Weekend(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Hymn for the Weekend(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Toh Phir Aao(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Toh Phir Aao(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Fallin For You(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Fallin For You(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Char Bottle Vodka.mp3
+2025-10-13T17:59:20 update: added /Char Bottle Vodka.mp3
+2025-10-13T17:59:20 update: reading /How Deep Is Your Love(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /How Deep Is Your Love(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Believer(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Believer(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Allah Maaf Kare(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Allah Maaf Kare(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /MUJHKO BARSAAT BANA LO(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: added /MUJHKO BARSAAT BANA LO(MP3_320K)_1.mp3
+2025-10-13T17:59:20 update: reading /Skyfall(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Skyfall(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Nothing Breaks Like a Heart(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Nothing Breaks Like a Heart(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Let Me Down Slowly(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Let Me Down Slowly(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Bulleya (From _Ae Dil Hai Mushkil_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Bulleya (From _Ae Dil Hai Mushkil_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Na(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Na(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Kala Chashma(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Kala Chashma(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Every Breath You Take(MP3_160K).mp3
+2025-10-13T17:59:20 update: added /Every Breath You Take(MP3_160K).mp3
+2025-10-13T17:59:20 update: reading /Me And My Broken Heart(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Me And My Broken Heart(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Call Me(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Call Me(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Photo (From _Luka Chuppi_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Photo (From _Luka Chuppi_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Dancing With Your Ghost(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Dancing With Your Ghost(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Somewhere I Belong(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Somewhere I Belong(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Last Mistake(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Last Mistake(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Creep(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Creep(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Main Tera Boyfriend (From _Raabta_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Main Tera Boyfriend (From _Raabta_)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Twist(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Twist(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /The Call of the Mountains(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /The Call of the Mountains(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Mirrors(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Mirrors(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Tears Don_t Fall(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Tears Don_t Fall(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Heavy(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Heavy(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Daru Badnaam(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Daru Badnaam(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /On The Floor (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /On The Floor (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Same(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Same(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Steal My Girl(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Steal My Girl(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /A Sky Full of Stars(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /A Sky Full of Stars(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /SANAM RE(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /SANAM RE(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Liar(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Liar(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Enter Sandman(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Enter Sandman(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Ayna(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Ayna(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Boulevard of Broken Dreams(MP3_320K).mp3
+2025-10-13T17:59:20 update: added /Boulevard of Broken Dreams(MP3_320K).mp3
+2025-10-13T17:59:20 update: reading /Legends Never Die - (Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Legends Never Die - (Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Midnight Hour(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Midnight Hour(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heathens(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heathens(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Alone And Forsaken(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Alone And Forsaken(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Aasan Nahin Yahan(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Aasan Nahin Yahan(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Wish You Were Here(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Wish You Were Here(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Radioactive(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Radioactive(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lying from You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lying from You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Jadukar(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Jadukar(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /On _ On(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /On _ On(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /We Are(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /We Are(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Vibe - Odhora (with lyrics)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Vibe - Odhora (with lyrics)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Demons(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Demons(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Chop Suey_(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Chop Suey_(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Redemption(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Redemption(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /My Jolly Sailor Bold(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /My Jolly Sailor Bold(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /La Isla Bonita(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /La Isla Bonita(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Dil Ibaadat(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Dil Ibaadat(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Nazar Lag Jayegi(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Nazar Lag Jayegi(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Somebody That I Used To Know(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Somebody That I Used To Know(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Over Each Other(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Over Each Other(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /New Divide(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /New Divide(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /cold_mess(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /cold_mess(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Everybody Knows(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Everybody Knows(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Zombie(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Zombie(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Take A Look Around(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Take A Look Around(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Last Resort(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Last Resort(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Dua Karo (From _Street Dancer 3D_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Dua Karo (From _Street Dancer 3D_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Fearless Pt. II(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Fearless Pt. II(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /lovely(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /lovely(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Immortals(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Immortals(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Sunny Sunny(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sunny Sunny(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Aadat Se Majboor(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Aadat Se Majboor(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I WANNA BE YOUR SLAVE(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I WANNA BE YOUR SLAVE(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /My Way(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /My Way(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /PAPI(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /PAPI(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /In The End (Mellen Gi Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /In The End (Mellen Gi Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Mayabee(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Mayabee(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bom Diggy Diggy (From _Sonu Ke Titu Ki Sweety_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bom Diggy Diggy (From _Sonu Ke Titu Ki Sweety_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Stereo Love(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Stereo Love(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Haan Main Galat (From _Love Aaj Kal_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Haan Main Galat (From _Love Aaj Kal_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ashes (from _Deadpool 2_ Motion Picture Soundtrack)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ashes (from _Deadpool 2_ Motion Picture Soundtrack)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lose Yourself(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lose Yourself(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Aerials(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Aerials(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Remember the Name(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Remember the Name(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Rap God(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Rap God(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Titanium (feat. Sia)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Titanium (feat. Sia)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Self Control(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Self Control(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Alone_ Pt. II(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Alone_ Pt. II(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Statement(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Statement(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Not Alone(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Not Alone(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Hotel California (2013 Remaster)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Hotel California (2013 Remaster)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Girls Like You (Cardi B Version)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Girls Like You (Cardi B Version)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I Hate Luv Storys(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I Hate Luv Storys(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Coca Cola Tu(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Coca Cola Tu(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Happy Together(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Happy Together(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Here We Stand(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Here We Stand(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /From the Inside(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /From the Inside(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heat Waves(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heat Waves(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Fallin_(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Fallin_(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Scared to Be Lonely(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /Scared to Be Lonely(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /FEEL NOTHING(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /FEEL NOTHING(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ke Tumi(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ke Tumi(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Dancin (Krono Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Dancin (Krono Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Massacre(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Massacre(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bad Liar(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bad Liar(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Somewhere Only We Know(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Somewhere Only We Know(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /505(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /505(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Streets(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Streets(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Piercing Light(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /Piercing Light(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Like a Stone(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Like a Stone(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Pal(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Pal(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Faint(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Faint(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /bad guy(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /bad guy(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Gasoline(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Gasoline(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /In the Name of Love(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /In the Name of Love(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Charpoka(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Charpoka(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /DIL CHEEZ TUJHE DEDI(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /DIL CHEEZ TUJHE DEDI(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bilionera(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bilionera(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lily(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lily(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Californication(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Californication(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lipstick Laga Ke(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lipstick Laga Ke(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /BLUE EYES(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /BLUE EYES(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I_ll Never Love Again (Film Version - Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I_ll Never Love Again (Film Version - Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Hall of Fame(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Hall of Fame(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /HANGOVER(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /HANGOVER(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /you should see me in a crown(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /you should see me in a crown(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Move Your Body (Alan Walker Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Move Your Body (Alan Walker Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Closer(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Closer(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Haule Haule(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Haule Haule(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Dhulabli (Radio Version)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Dhulabli (Radio Version)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Whore(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Whore(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Duniyaa (From _Luka Chuppi_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Duniyaa (From _Luka Chuppi_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Always Remember Us This Way(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Always Remember Us This Way(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Mary On A Cross(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Mary On A Cross(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Kiss the Sky (from The Wild Robot)(MP3_320K)_private.lrc
+2025-10-13T17:59:21 ffmpeg/lrc: Format lrc probed with size=2048 and score=50
+2025-10-13T17:59:21 ffmpeg/lrc: Before avformat_find_stream_info() pos: 2171 bytes read:2171 seeks:0 nb_streams:1
+2025-10-13T17:59:21 ffmpeg/lrc: All info found
+2025-10-13T17:59:21 ffmpeg/lrc: stream 0: start_time: NOPTS duration: NOPTS
+2025-10-13T17:59:21 ffmpeg/lrc: format: start_time: NOPTS duration: NOPTS (estimate from bit rate) bitrate=0 kb/s
+2025-10-13T17:59:21 ffmpeg/lrc: After avformat_find_stream_info() pos: 2171 bytes read:2171 seeks:0 frames:0
+2025-10-13T17:59:21 update: ignoring unrecognized file /Kiss the Sky (from The Wild Robot)(MP3_320K)_private.lrc
+2025-10-13T17:59:21 update: reading /Happy Nation (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Happy Nation (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Think(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Think(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Enna Sona (From _OK Jaanu_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Enna Sona (From _OK Jaanu_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Sajni(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sajni(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Fairytale(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Fairytale(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I Like Me Better(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I Like Me Better(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Buried Alive(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Buried Alive(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Alibi (with Pabllo Vittar _ Yseult)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Alibi (with Pabllo Vittar _ Yseult)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Fantastic (from the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Fantastic (from the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Dreams pt. II(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Dreams pt. II(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /War of Change(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /War of Change(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Safari(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Safari(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I Got You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I Got You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Rasputin(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Rasputin(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Teri Meri Kahaani(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Teri Meri Kahaani(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Rockabye(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Rockabye(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Shayad (From _Love Aaj Kal_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Shayad (From _Love Aaj Kal_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /PINK LIPS(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /PINK LIPS(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Die With A Smile(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Die With A Smile(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /As It Was(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /As It Was(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Middle Finger(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Middle Finger(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Nashe Si Chadh Gayi(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Nashe Si Chadh Gayi(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Mirror(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Mirror(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /La La La (Brazil 2014)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /La La La (Brazil 2014)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Taki Taki(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Taki Taki(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Habits (Stay High)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Habits (Stay High)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /21 Guns(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /21 Guns(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Worth It(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Worth It(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Paradise(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Paradise(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Aladdin(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Aladdin(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Megh(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Megh(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lambiyaan Si Judaiyaan (From _Raabta_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lambiyaan Si Judaiyaan (From _Raabta_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Manali Trance(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Manali Trance(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Jericho(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Jericho(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /My Oh My(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /My Oh My(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Maniac(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /Maniac(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Na Pawar Golpo(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Na Pawar Golpo(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Separate Ways (Worlds Apart) [2023 Remaster](MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Separate Ways (Worlds Apart) [2023 Remaster](MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Sweet Little Lies(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sweet Little Lies(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Opare(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Opare(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Intentions(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Intentions(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /This Is The Life(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /This Is The Life(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heavy Is the Crown(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heavy Is the Crown(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Up From the Bottom(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Up From the Bottom(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Shadows(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Shadows(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Mind Over Matter(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Mind Over Matter(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Duvet(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Duvet(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Livin_ in a World Without You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Livin_ in a World Without You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Onno Groher Chand(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Onno Groher Chand(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bad Guy(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: added /Bad Guy(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: reading /High and Dry(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /High and Dry(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bheegi Bheegi (From _Gangster_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bheegi Bheegi (From _Gangster_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Milne Hai Mujhse Aayi(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Milne Hai Mujhse Aayi(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /You_re Still The One by Shania Twain _ Acoustic cover by Jada Facer(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /You_re Still The One by Shania Twain _ Acoustic cover by Jada Facer(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Perfect 10(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Perfect 10(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Arcade(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Arcade(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Show Me the Meaning of Being Lonely(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Show Me the Meaning of Being Lonely(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Cheap Thrills(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Cheap Thrills(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Gimme_ Gimme_ Gimme_ (A Man After Midnight)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Gimme_ Gimme_ Gimme_ (A Man After Midnight)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ude Dil Befikre(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ude Dil Befikre(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /What I_ve Done(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /What I_ve Done(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I Love You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I Love You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Those Eyes(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Those Eyes(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ignite(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ignite(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Paint It_ Black(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Paint It_ Black(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ik Mulaqaat(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ik Mulaqaat(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Cold(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Cold(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heeriye(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heeriye(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Amar Shotto(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Amar Shotto(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Dusk Till Dawn (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Dusk Till Dawn (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Is It Love(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: added /Is It Love(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: reading /Unholy(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Unholy(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Sanam Teri Kasam(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sanam Teri Kasam(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /THE DEATH OF PEACE OF MIND(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /THE DEATH OF PEACE OF MIND(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /LET THE WORLD BURN(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /LET THE WORLD BURN(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Listen To Your Heart(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Listen To Your Heart(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /WAJAH TUM HO(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /WAJAH TUM HO(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bela sese Ayub Bacho Full Bangla Song(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bela sese Ayub Bacho Full Bangla Song(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lost(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lost(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Wildest Dreams(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Wildest Dreams(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Sraboner meghgulo jaro holo akashe _ শ্রাবনের মেঘগুলো জড়ো হলো আকাশে _ Different touch(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sraboner meghgulo jaro holo akashe _ শ্রাবনের মেঘগুলো জড়ো হলো আকাশে _ Different touch(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Streets (Silhouette Remix)(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /Streets (Silhouette Remix)(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /If You Believe(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /If You Believe(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Decode(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Decode(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Courtesy Call(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Courtesy Call(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /My Monsters(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /My Monsters(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Come Play (from the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Come Play (from the series Arcane League of Legends)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /DIL MEIN CHHUPA LOONGA(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /DIL MEIN CHHUPA LOONGA(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Save Me(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Save Me(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Hero(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Hero(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /I_m Good (Blue)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I_m Good (Blue)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Wicked Games(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Wicked Games(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /GhorGari(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /GhorGari(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Chip(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Chip(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Me_ Myself _ I(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /Me_ Myself _ I(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /GODS(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /GODS(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Bloody Mary(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bloody Mary(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /High Hopes(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /High Hopes(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Priyanka Chopra _Exotic_ (Audio)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Priyanka Chopra _Exotic_ (Audio)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Criminal(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Criminal(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /The Disco Song(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /The Disco Song(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /The Hills(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /The Hills(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /People(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /People(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /[I Just] Died In Your Arms(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /[I Just] Died In Your Arms(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /I Wanna Tera Ishq(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /I Wanna Tera Ishq(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Demons(MP3_320K) (1).mp3
+2025-10-13T17:59:21 update: added /Demons(MP3_320K) (1).mp3
+2025-10-13T17:59:21 update: reading /Sing Me to Sleep (Marshmello Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sing Me to Sleep (Marshmello Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lover Boy(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lover Boy(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Sweet Dreams (Are Made of This) (2005 Remaster)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Sweet Dreams (Are Made of This) (2005 Remaster)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Hail to the King(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Hail to the King(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /KABHI JO BAADAL BARSE(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /KABHI JO BAADAL BARSE(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Señorita(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Señorita(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Abar Hashimukh(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Abar Hashimukh(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Blinding Lights(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Blinding Lights(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Paradise(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: added /Paradise(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: reading /Given Up(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Given Up(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /In the End(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /In the End(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /House of Memories(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /House of Memories(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Set Fire to the Rain(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Set Fire to the Rain(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Wolves(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Wolves(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Diamond Heart(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Diamond Heart(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lost(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: added /Lost(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: reading /Zara Sa(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Zara Sa(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Thoda Thoda Pyaar(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Thoda Thoda Pyaar(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Mirror(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: added /Mirror(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: reading /Amar Sonar Bangla(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Amar Sonar Bangla(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Love The Way You Lie(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Love The Way You Lie(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /All We Know(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /All We Know(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Different World(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Different World(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Spending My Time(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Spending My Time(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Numb(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Numb(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Earth Song(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Earth Song(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Breaking the Habit(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Breaking the Habit(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Everybody Dies In Their Nightmares(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Everybody Dies In Their Nightmares(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Cruel Summer(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: added /Cruel Summer(MP3_320K)_1.mp3
+2025-10-13T17:59:21 update: reading /Je Shohore Ami Nei(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Je Shohore Ami Nei(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ghungroo(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ghungroo(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Outlaw(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Outlaw(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Jee Le Zaraa(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Jee Le Zaraa(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Baaton Ko Teri(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Baaton Ko Teri(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Superman(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Superman(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Runaway(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Runaway(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Aashiq Banaya Aapne (From _Hate Story Iv_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Aashiq Banaya Aapne (From _Hate Story Iv_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Until I Found You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Until I Found You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Bagdhara - Proticchobi (প্রতিচ্ছবি) - Official Music Video(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Bagdhara - Proticchobi (প্রতিচ্ছবি) - Official Music Video(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Nothing Else Matters(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Nothing Else Matters(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Company(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Company(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heaven(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heaven(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /AJ Rate Kono Rupkotha Nei(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /AJ Rate Kono Rupkotha Nei(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Last One Standing (From Venom_ Let There Be Carnage)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Last One Standing (From Venom_ Let There Be Carnage)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heart Attack(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heart Attack(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /My Last Breath(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /My Last Breath(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /SAD GIRLZ LUV MONEY (Remix)(MP3_320K)_private.lrc
+2025-10-13T17:59:21 ffmpeg/lrc: Format lrc probed with size=2048 and score=50
+2025-10-13T17:59:21 ffmpeg/lrc: Before avformat_find_stream_info() pos: 3167 bytes read:3167 seeks:0 nb_streams:1
+2025-10-13T17:59:21 ffmpeg/lrc: All info found
+2025-10-13T17:59:21 ffmpeg/lrc: stream 0: start_time: NOPTS duration: NOPTS
+2025-10-13T17:59:21 ffmpeg/lrc: format: start_time: NOPTS duration: NOPTS (estimate from bit rate) bitrate=0 kb/s
+2025-10-13T17:59:21 ffmpeg/lrc: After avformat_find_stream_info() pos: 3167 bytes read:3167 seeks:0 frames:0
+2025-10-13T17:59:21 update: ignoring unrecognized file /SAD GIRLZ LUV MONEY (Remix)(MP3_320K)_private.lrc
+2025-10-13T17:59:21 update: reading /Back In Black(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Back In Black(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Tevvez  - Glimmer of Hope [Extended Mix](MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Tevvez  - Glimmer of Hope [Extended Mix](MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Hoteo Pare(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Hoteo Pare(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ola La(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ola La(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Where We Started(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Where We Started(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lithium(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /Lithium(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Careless Whisper(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Careless Whisper(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Amake Aamar Moto Thaakte Dao(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Amake Aamar Moto Thaakte Dao(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Gangnam Style(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Gangnam Style(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Heroes Tonight(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Heroes Tonight(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /In the Air Tonight(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /In the Air Tonight(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Initial D - Deja Vu(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Initial D - Deja Vu(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Call Me(MP3_320K) (1).mp3
+2025-10-13T17:59:21 update: added /Call Me(MP3_320K) (1).mp3
+2025-10-13T17:59:21 update: reading /Koi Fariyaad - Shrey Singhal - Official Video HD(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Koi Fariyaad - Shrey Singhal - Official Video HD(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Kehta Hai Pal Pal(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Kehta Hai Pal Pal(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Is It Love(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Is It Love(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Massacre(MP3_320K)_private.lrc
+2025-10-13T17:59:21 update: ignoring unrecognized file /Massacre(MP3_320K)_private.lrc
+2025-10-13T17:59:21 update: reading /Deadwood(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Deadwood(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /We Will Rock You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /We Will Rock You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Nirvana - Something in the Way _ The Batman Soundtrack(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Nirvana - Something in the Way _ The Batman Soundtrack(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Eminem_ Billie Eilish - Staring at the Sky (ft. Alex Kehm) DJ Møkdust Remix 2024(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Eminem_ Billie Eilish - Staring at the Sky (ft. Alex Kehm) DJ Møkdust Remix 2024(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Amare Nesha Korona _ আমারে নেশা কোরোনা _ Pagla Imran _ Autumnal Moon _ Bangla New Song 2019(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Amare Nesha Korona _ আমারে নেশা কোরোনা _ Pagla Imran _ Autumnal Moon _ Bangla New Song 2019(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /CASTLE OF GLASS(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /CASTLE OF GLASS(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Love Me Like You Do (From _Fifty Shades Of Grey_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Love Me Like You Do (From _Fifty Shades Of Grey_)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Night Changes(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Night Changes(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Fight Back(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Fight Back(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /a thousand years(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /a thousand years(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Shakkhi(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Shakkhi(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Wait For Me(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Wait For Me(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Moho(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Moho(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /STAR WALKIN_ (League of Legends Worlds Anthem)(MP3_160K).mp3
+2025-10-13T17:59:21 update: added /STAR WALKIN_ (League of Legends Worlds Anthem)(MP3_160K).mp3
+2025-10-13T17:59:21 update: reading /Read My Lips(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Read My Lips(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Next To Me(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Next To Me(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Aaro Ekbar(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Aaro Ekbar(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Robbers(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Robbers(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Human(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Human(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Faded(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Faded(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Ciao Adios(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Ciao Adios(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Spirits(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Spirits(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Separate Ways (Worlds Apart) (Bryce Miller_Alloy Tracks Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Separate Ways (Worlds Apart) (Bryce Miller_Alloy Tracks Remix)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Infinity(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Infinity(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Leave Out All The Rest(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Leave Out All The Rest(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Lost on You(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Lost on You(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Impossible(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Impossible(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /November Rain(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /November Rain(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Starboy(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Starboy(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Angels Lullaby(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Angels Lullaby(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Mr. Saxobeat (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: added /Mr. Saxobeat (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:21 update: reading /Don_t Let Me Down(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Don_t Let Me Down(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Running Up That Hill (A Deal With God)(MP3_320K)_private.lrc
+2025-10-13T17:59:22 ffmpeg/lrc: Format lrc probed with size=2048 and score=50
+2025-10-13T17:59:22 ffmpeg/lrc: Before avformat_find_stream_info() pos: 2574 bytes read:2574 seeks:0 nb_streams:1
+2025-10-13T17:59:22 ffmpeg/lrc: All info found
+2025-10-13T17:59:22 ffmpeg/lrc: stream 0: start_time: NOPTS duration: NOPTS
+2025-10-13T17:59:22 ffmpeg/lrc: format: start_time: NOPTS duration: NOPTS (estimate from bit rate) bitrate=0 kb/s
+2025-10-13T17:59:22 ffmpeg/lrc: After avformat_find_stream_info() pos: 2574 bytes read:2574 seeks:0 frames:0
+2025-10-13T17:59:22 update: ignoring unrecognized file /Running Up That Hill (A Deal With God)(MP3_320K)_private.lrc
+2025-10-13T17:59:22 update: reading /Love You Like a Love Song(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Love You Like a Love Song(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Attention(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Attention(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /BoroBoro (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /BoroBoro (Radio Edit)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Thank You(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Thank You(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Tujhe Bhula Diya(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Tujhe Bhula Diya(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Last Hurrah(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Last Hurrah(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Hot Stuff(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Hot Stuff(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Kate Rusby  - I Am Stretched On Your Grave  ( Peaky Blinders )(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Kate Rusby  - I Am Stretched On Your Grave  ( Peaky Blinders )(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Fake It(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Fake It(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /The Spectre(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /The Spectre(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Ghuri(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Ghuri(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Phoenix(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Phoenix(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /HUMBLE(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /HUMBLE(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Hello(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Hello(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Aal Izz Well(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Aal Izz Well(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Chamber Of Reflection(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Chamber Of Reflection(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Tera Ghata(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Tera Ghata(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Centuries(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Centuries(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Kryptonite(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Kryptonite(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Everyday Normal Guy 2(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Everyday Normal Guy 2(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Amar Aguner Chhai(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Amar Aguner Chhai(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /There_s Nothing Holdin_ Me Back(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /There_s Nothing Holdin_ Me Back(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Akh Lad Jaave (From _Loveyatri_)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Akh Lad Jaave (From _Loveyatri_)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Under The Influence(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Under The Influence(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Say My Name(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Say My Name(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Khali Khali Dil (From _Tera Intezaar_)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Khali Khali Dil (From _Tera Intezaar_)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Warriors(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Warriors(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /ITACHI(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /ITACHI(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Way down We Go(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Way down We Go(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Aami Tomar Kache(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Aami Tomar Kache(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /I Don_t Care (US Version)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /I Don_t Care (US Version)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Khairiyat(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Khairiyat(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /ily (i love you baby)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /ily (i love you baby)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Ride It(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Ride It(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Beautiful In White(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Beautiful In White(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Sweet Child O_ Mine(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Sweet Child O_ Mine(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Fly Away(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Fly Away(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Older(MP3_320K)_1.mp3
+2025-10-13T17:59:22 update: added /Older(MP3_320K)_1.mp3
+2025-10-13T17:59:22 update: reading /KHUDAAI(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /KHUDAAI(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Work from Home(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Work from Home(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Car_s Outside(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Car_s Outside(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Wonderland(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Wonderland(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Give Me Some Sunshine(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Give Me Some Sunshine(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Without Me(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Without Me(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Porinita(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Porinita(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Tor Premete(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Tor Premete(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /I Was Made For Lovin_ You(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /I Was Made For Lovin_ You(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Mockingbird(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Mockingbird(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Control(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Control(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Mortals(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Mortals(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Baarish(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Baarish(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Renegade(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Renegade(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /All of You(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /All of You(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Stressed Out(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Stressed Out(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /RISE(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /RISE(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Tamak Pata(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Tamak Pata(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Tomar Jonno(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Tomar Jonno(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Havana(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Havana(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Running Up That Hill (A Deal With God)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Running Up That Hill (A Deal With God)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Call Out My Name(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Call Out My Name(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /You_re Still The One(MP3_160K).mp3
+2025-10-13T17:59:22 update: added /You_re Still The One(MP3_160K).mp3
+2025-10-13T17:59:22 update: reading /Ei Obelay(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Ei Obelay(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Mohamaya (From _BORBAAD_)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Mohamaya (From _BORBAAD_)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /BURN IT DOWN(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /BURN IT DOWN(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /The Diary of Jane (Single Version)(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /The Diary of Jane (Single Version)(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Say Goodbye(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Say Goodbye(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /LOST IN THE ECHO(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /LOST IN THE ECHO(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Never Gonna Give You Up(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Never Gonna Give You Up(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Aurora(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Aurora(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /E.T(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /E.T(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Numb(MP3_320K)_1.mp3
+2025-10-13T17:59:22 update: added /Numb(MP3_320K)_1.mp3
+2025-10-13T17:59:22 update: reading /I Hate Everything About You(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /I Hate Everything About You(MP3_320K).mp3
+2025-10-13T17:59:22 update: reading /Zara Sa Remix With Kiss Me Through The Phone - DJ - HouseMusicHD(MP3_320K).mp3
+2025-10-13T17:59:22 update: added /Zara Sa Remix With Kiss Me Through The Phone - DJ - HouseMusicHD(MP3_320K).mp3
+2025-10-13T17:59:22 simple_db: removing empty directories from DB
+2025-10-13T17:59:22 simple_db: sorting DB
+2025-10-13T17:59:22 simple_db: writing DB
+2025-10-13T17:59:22 update: finished
+2025-10-13T17:59:22 sticker: spawned thread for cleanup job
+2025-10-13T17:59:22 sticker: begin cleanup
+2025-10-13T17:59:22 sticker: end cleanup: 0 stickers deleted
+2025-10-13T18:00:01 state_file: Saving state file /home/hridoy004/.config/mpd/state
+2025-10-13T18:01:37 state_file: Loading state file /home/hridoy004/.config/mpd/state
+2025-10-13T18:01:37 event: RTIOThread could not get realtime scheduling, continuing anyway: sched_setscheduler failed: Operation not permitted
+2025-10-13T18:02:10 state_file: Saving state file /home/hridoy004/.config/mpd/state
+2025-10-13T18:04:29 mixer: Failed to read mixer for "My ALSA Device": no such mixer control: PCM
+2025-10-13T18:05:11 mixer: Failed to set mixer for "My ALSA Device": no such mixer control: PCM
+2025-10-13T18:05:11 exception: Failed to set mixer for "My ALSA Device"; no such mixer control: PCM
+2025-10-13T18:07:09 exception: Not playing

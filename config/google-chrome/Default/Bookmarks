@@ -1,0 +1,56 @@
+{
+   "checksum": "9fbebbab67a0606d6de96b6dcca48055",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13404577200956573",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13404579729461466",
+               "date_last_used": "0",
+               "guid": "b267afc5-0e95-4cde-a1d5-45fcda49abbb",
+               "id": "6",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "Michael Stefano's Nasty Tales - the Original Uncut: Anal Porn feat. Leah Jaye | xHamster",
+               "type": "url",
+               "url": "https://xhamster.com/videos/michael-stefanos-nasty-tales-the-original-uncut-xh9mchc"
+            } ],
+            "date_added": "13404579632887390",
+            "date_last_used": "0",
+            "date_modified": "13404579729461466",
+            "guid": "d6daf0c3-1009-46f9-abc7-b2364d7efacd",
+            "id": "5",
+            "name": "goods",
+            "type": "folder"
+         } ],
+         "date_added": "13404577200956573",
+         "date_last_used": "0",
+         "date_modified": "13404579632888079",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13404577200956573",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

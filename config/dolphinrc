@@ -1,0 +1,13 @@
+[General]
+Version=202
+ViewPropsTimestamp=2025,10,1,20,5,31.98
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[ViewPropertiesDialog]
+1920x1080 screen: Window-Maximized=true

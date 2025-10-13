@@ -1,0 +1,108 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "475562232f2775465c4df5030b05774022233cabddb61ecb64dac0babaac4948",
+    "telemetry.devDeviceId": "ccbf5740-f4f2-4762-a4a5-86fc18026db9",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/hridoy004/notepad"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 42,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/hridoy004/l": "__default__profile__",
+            "file:///home/hridoy004/l/client": "__default__profile__",
+            "file:///home/hridoy004/ljs": "__default__profile__",
+            "file:///home/hridoy004/next": "__default__profile__",
+            "file:///home/hridoy004/.local/share/dotfiles/config/hypr": "__default__profile__",
+            "file:///home/hridoy004/server": "__default__profile__",
+            "file:///home/hridoy004/notepad": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/hridoy004/notepad",
+            "backupPath": "/home/hridoy004/.config/Code/Backups/ed6bf4f814d77f64078335a7097d29ff",
+            "uiState": {
+                "mode": 1,
+                "x": 6,
+                "y": 37,
+                "width": 1908,
+                "height": 1037,
+                "zoomLevel": 1
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 244,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 244,
+            "auxiliaryBarWidth": 238,
+            "workspaces": {
+                "cc960418aa6b94fdb9f23559cd1e28a6": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "5ee42f4a24a2b247d38f78294b00ffec": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "7d4315083fc0fd28ce51aef141ed0d66": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "4d10a827da2b05d79018c3de75b1df07": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "d4f1afbb73a3c6c40680b55c02c179ff": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "1280ff1c70da5ce23ad1cb0ecfb16939": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "86ff832b5887064a6f5bed880410cca4": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

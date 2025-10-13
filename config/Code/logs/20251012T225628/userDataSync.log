@@ -1,0 +1,11 @@
+2025-10-12 22:56:33.332 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2025-10-12 22:56:33.332 [info] [AutoSync] Enabled.
+2025-10-12 22:56:33.332 [info] [AutoSync] Suspended until auth token is available.
+2025-10-12 22:56:36.168 [info] [AutoSync] Triggered by Interval
+2025-10-12 22:56:36.169 [info] Sync started.
+2025-10-12 22:56:40.412 [info] Settings: Updated remote settings
+2025-10-12 22:56:40.426 [info] Settings: Updated last synchronized settings
+2025-10-12 22:56:41.089 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-10-12 22:56:41.131 [info] Snippets: No changes found during synchronizing snippets.
+2025-10-12 22:56:41.139 [info] Tasks: No changes found during synchronizing tasks.
+2025-10-12 22:56:41.151 [info] Mcp: No changes found during synchronizing mcp.

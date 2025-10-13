@@ -1,0 +1,14 @@
+2025-10-12 23:02:25.164 [info] update#setState idle
+2025-10-12 23:02:55.167 [info] update#setState checking for updates
+2025-10-12 23:03:01.301 [error] #1: https://update.code.visualstudio.com/api/update/linux-x64/stable/f220831ea2d946c0dcb0f3eaa480eb435a2c1260 - error undefined net::ERR_TIMED_OUT
+2025-10-12 23:03:01.303 [error] update#isLatestVersion(): failed to check for updates
+2025-10-12 23:03:01.304 [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123921)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-10-12 23:03:22.511 [info] Extension host with pid 79443 exited with code: 0, signal: unknown.
+2025-10-12 23:03:23.027 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 79453]: crashed with code 15 and reason 'killed'
+2025-10-12 23:03:23.590 [error] #2: https://update.code.visualstudio.com/api/update/linux-x64/stable/f220831ea2d946c0dcb0f3eaa480eb435a2c1260 - error undefined net::ERR_TIMED_OUT
+2025-10-12 23:03:23.591 [error] update#isLatestVersion(): failed to check for updates
+2025-10-12 23:03:23.591 [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123921)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)

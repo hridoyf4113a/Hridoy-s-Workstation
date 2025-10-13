@@ -1,0 +1,8 @@
+2025-10-12 23:03:24.566 [info] update#setState idle
+2025-10-12 23:03:54.563 [info] update#setState checking for updates
+2025-10-12 23:04:06.312 [error] #1: https://update.code.visualstudio.com/api/update/linux-x64/stable/f220831ea2d946c0dcb0f3eaa480eb435a2c1260 - error undefined net::ERR_TIMED_OUT
+2025-10-12 23:04:06.314 [error] update#isLatestVersion(): failed to check for updates
+2025-10-12 23:04:06.317 [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123921)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+2025-10-12 23:04:13.867 [info] Extension host with pid 80062 exited with code: 0, signal: unknown.

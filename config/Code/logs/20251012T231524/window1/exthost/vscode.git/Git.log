@@ -1,0 +1,67 @@
+2025-10-12 23:15:31.112 [info] [main] Log level: Info
+2025-10-12 23:15:31.112 [info] [main] Validating found git in: "git"
+2025-10-12 23:15:31.112 [info] [main] Using git "2.51.0" from "git"
+2025-10-12 23:15:31.112 [info] [Model][doInitialScan] Initial repository scan started
+2025-10-12 23:15:31.112 [info] > git rev-parse --show-toplevel [19ms]
+2025-10-12 23:15:31.112 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:31.112 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-12 23:15:31.112 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [7ms]
+2025-10-12 23:15:31.112 [info] [Model][openRepository] Opened repository (path): /home/hridoy004/notepad/client
+2025-10-12 23:15:31.112 [info] [Model][openRepository] Opened repository (real path): /home/hridoy004/notepad/client
+2025-10-12 23:15:31.112 [info] [Model][openRepository] Opened repository (kind): repository
+2025-10-12 23:15:31.112 [info] > git config --get commit.template [7ms]
+2025-10-12 23:15:31.112 [info] > git fetch [20ms]
+2025-10-12 23:15:31.112 [info] > git rev-parse --show-toplevel [11ms]
+2025-10-12 23:15:31.112 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:31.112 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-10-12 23:15:31.112 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:15:31.112 [info] > git config --get commit.template [13ms]
+2025-10-12 23:15:31.112 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-10-12 23:15:31.112 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:15:31.117 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [56ms]
+2025-10-12 23:15:31.119 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [63ms]
+2025-10-12 23:15:31.129 [info] > git config --get --local branch.main.vscode-merge-base [4ms]
+2025-10-12 23:15:31.130 [warning] [Git][config] git config failed: Failed to execute git
+2025-10-12 23:15:31.137 [info] > git config --get commit.template [21ms]
+2025-10-12 23:15:32.608 [info] > git reflog main --grep-reflog=branch: Created from *. [1470ms]
+2025-10-12 23:15:32.914 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:15:32.973 [info] > git check-ignore -v -z --stdin [356ms]
+2025-10-12 23:15:32.995 [info] > git rev-parse --show-toplevel [61ms]
+2025-10-12 23:15:32.995 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:32.995 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [73ms]
+2025-10-12 23:15:33.249 [info] > git status -z -uall [247ms]
+2025-10-12 23:15:33.249 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [233ms]
+2025-10-12 23:15:33.322 [info] > git rev-parse --show-toplevel [74ms]
+2025-10-12 23:15:33.322 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:15:33.426 [info] > git rev-parse --show-toplevel [94ms]
+2025-10-12 23:15:33.426 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-12 23:16:01.146 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:16:01.147 [info] > git config --get commit.template [7ms]
+2025-10-12 23:16:01.148 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-10-12 23:16:01.160 [info] > git status -z -uall [7ms]
+2025-10-12 23:16:01.162 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-10-12 23:16:06.212 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:16:06.214 [info] > git config --get commit.template [24ms]
+2025-10-12 23:16:06.218 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-10-12 23:16:06.261 [info] > git status -z -uall [24ms]
+2025-10-12 23:16:06.266 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2025-10-12 23:16:11.324 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:16:11.326 [info] > git config --get commit.template [24ms]
+2025-10-12 23:16:11.331 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-10-12 23:16:11.385 [info] > git status -z -uall [31ms]
+2025-10-12 23:16:11.395 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2025-10-12 23:16:16.447 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:16:16.449 [info] > git config --get commit.template [19ms]
+2025-10-12 23:16:16.452 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-10-12 23:16:16.476 [info] > git status -z -uall [10ms]
+2025-10-12 23:16:16.478 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-10-12 23:16:30.758 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:16:30.762 [info] > git config --get commit.template [39ms]
+2025-10-12 23:16:30.767 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-10-12 23:16:30.793 [info] > git status -z -uall [13ms]
+2025-10-12 23:16:30.795 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-10-12 23:16:35.840 [info] [Git][getRemotes] No remotes found in the git config file
+2025-10-12 23:16:35.842 [info] > git config --get commit.template [18ms]
+2025-10-12 23:16:35.843 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-10-12 23:16:35.859 [info] > git status -z -uall [9ms]
+2025-10-12 23:16:35.860 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]

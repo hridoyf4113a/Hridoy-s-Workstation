@@ -1,0 +1,33 @@
+2025-10-12 22:57:39.892 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2025-10-12 22:57:39.892 [info] [AutoSync] Enabled.
+2025-10-12 22:57:39.892 [info] [AutoSync] Suspended until auth token is available.
+2025-10-12 22:57:44.043 [info] [AutoSync] Triggered by Interval
+2025-10-12 22:57:44.043 [info] Sync started.
+2025-10-12 22:57:45.742 [info] Settings: No changes found during synchronizing settings.
+2025-10-12 22:57:45.930 [info] Keybindings: No changes found during synchronizing keybindings.
+2025-10-12 22:57:45.970 [info] Snippets: No changes found during synchronizing snippets.
+2025-10-12 22:57:45.989 [info] Tasks: No changes found during synchronizing tasks.
+2025-10-12 22:57:46.008 [info] Mcp: No changes found during synchronizing mcp.
+2025-10-12 22:57:46.260 [info] GlobalState: No changes found during synchronizing ui state.
+2025-10-12 22:57:46.295 [info] GlobalState: Updated last synchronized ui state
+2025-10-12 22:57:46.392 [info] Extensions: No changes found during synchronizing extensions.
+2025-10-12 22:57:46.402 [info] Prompts: No changes found during synchronizing prompts.
+2025-10-12 22:57:46.405 [info] Profiles: No changes found during synchronizing profiles.
+2025-10-12 22:57:46.410 [info] Sync done. Took 2377ms
+2025-10-12 22:58:07.819 [info] [AutoSync] Triggered by Activity
+2025-10-12 22:58:07.821 [info] Sync started.
+2025-10-12 23:00:45.995 [info] Request failed https://vscode-sync.trafficmanager.net/v1/manifest
+2025-10-12 23:00:45.996 [error] RequestFailed (UserDataSyncError) syncResource:unknown operationId:unknown: Connection refused for the request 'https://vscode-sync.trafficmanager.net/v1/manifest'.
+    at gu.D (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:102:23017)
+    at async gu.manifest (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:102:20091)
+    at async Ku.createSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:102:134486)
+    at async cd.I (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:109:9216)
+    at async cd.H (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:109:8860)
+2025-10-12 23:00:45.997 [error] RequestFailed (UserDataSyncError) syncResource:unknown operationId:unknown: Connection refused for the request 'https://vscode-sync.trafficmanager.net/v1/manifest'.
+    at gu.D (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:102:23017)
+    at async gu.manifest (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:102:20091)
+    at async Ku.createSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:102:134486)
+    at async cd.I (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:109:9216)
+    at async cd.H (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:109:8860)
+2025-10-12 23:00:45.998 [info] [AutoSync] Triggered by Activity
+2025-10-12 23:00:45.999 [info] Sync started.

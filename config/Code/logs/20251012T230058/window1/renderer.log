@@ -1,0 +1,34 @@
+2025-10-12 23:01:03.325 [info] Started local extension host with pid 78726.
+2025-10-12 23:01:05.285 [info] Settings Sync: Account status changed from uninitialized to available
+2025-10-12 23:01:09.575 [error] An unknown error occurred. Please consult the log for more details.
+2025-10-12 23:01:15.752 [error] Error while getting the latest version for the extension bradlc.vscode-tailwindcss from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.761 [error] Error while getting the latest version for the extension christian-kohler.path-intellisense from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.771 [error] Error while getting the latest version for the extension dbaeumer.vscode-eslint from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.777 [error] Error while getting the latest version for the extension dsznajder.es7-react-js-snippets from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.780 [error] Error while getting the latest version for the extension esbenp.prettier-vscode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.783 [error] Error while getting the latest version for the extension formulahendry.auto-rename-tag from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.786 [error] Error while getting the latest version for the extension rangav.vscode-thunder-client from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.789 [error] Error while getting the latest version for the extension usernamehw.errorlens from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.791 [error] Error while getting the latest version for the extension vscodevim.vim from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:15.795 [error] Error while getting the latest version for the extension xabikos.javascriptsnippets from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:01:25.756 [error] Error while getting the latest version for the extension bradlc.vscode-tailwindcss. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.765 [error] Error while getting the latest version for the extension christian-kohler.path-intellisense. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.783 [error] Error while getting the latest version for the extension dbaeumer.vscode-eslint. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.793 [error] Error while getting the latest version for the extension dsznajder.es7-react-js-snippets. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.796 [error] Error while getting the latest version for the extension esbenp.prettier-vscode. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.799 [error] Error while getting the latest version for the extension formulahendry.auto-rename-tag. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.803 [error] Error while getting the latest version for the extension rangav.vscode-thunder-client. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.806 [error] Error while getting the latest version for the extension usernamehw.errorlens. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.810 [error] Error while getting the latest version for the extension vscodevim.vim. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:25.814 [error] Error while getting the latest version for the extension xabikos.javascriptsnippets. Error: Fetch timeout: 10000ms
+2025-10-12 23:01:35.201 [info] [perf] Render performance baseline is 29ms
+2025-10-12 23:01:35.203 [error] [chat entitlement] request: error TypeError: Failed to fetch
+2025-10-12 23:01:35.750 [error] Failed to fetch entitlements Failed to fetch
+2025-10-12 23:01:35.765 [error] Failed to fetch token entitlements Failed to fetch
+2025-10-12 23:01:44.987 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:01:44.987 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList
+2025-10-12 23:01:54.990 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:04.995 [error] Error while getting the latest version for the extension GitHub.copilot. Error: Fetch timeout: 10000ms
+2025-10-12 23:02:05.960 [warning] Settings pattern "mcp" doesn't match any settings
+2025-10-12 23:02:15.988 [error] Error while getting the latest version for the extension GitHub.copilot from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2025-10-12 23:02:23.075 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.workingCopyHistory

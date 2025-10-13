@@ -1,0 +1,15 @@
+2025/10/10-16:00:42.954 b1ed Reusing MANIFEST /home/hridoy004/.config/google-chrome/Default/IndexedDB/https_moviebox.ph_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/10-16:00:42.955 b1ed Recovering log #52
+2025/10/10-16:00:42.958 b1ed Reusing old log /home/hridoy004/.config/google-chrome/Default/IndexedDB/https_moviebox.ph_0.indexeddb.leveldb/000052.log 
+2025/10/10-16:00:43.048 b1ec Compacting 1@1 + 1@2 files
+2025/10/10-16:00:43.054 b1ec Generated table #55@1: 671 keys, 45080 bytes
+2025/10/10-16:00:43.054 b1ec Compacted 1@1 + 1@2 files => 45080 bytes
+2025/10/10-16:00:43.056 b1ec compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/10-16:00:55.310 b20a Level-0 table #57: started
+2025/10/10-16:00:55.312 b20a Level-0 table #57: 31602 bytes OK
+2025/10/10-16:00:55.313 b20a Delete type=2 #51
+2025/10/10-16:00:55.313 b20a Delete type=2 #53
+2025/10/10-16:00:55.313 b20a Delete type=0 #52
+2025/10/10-16:00:55.314 b1eb Manual compaction at level-0 from '\x00\x13\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x14\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/10-16:10:57.403 b1b5 Compacting 1@1 + 1@2 files
+2025/10/10-16:10:57.408 b1b5 compacted to: files[ 0 1 1 0 0 0 0 ]
